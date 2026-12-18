@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #f1ebd8;
+    background-image: 
+      radial-gradient(#141414 0.75px, transparent 0.75px), 
+      radial-gradient(#141414 0.75px, #f1ebd8 0.75px);
+    background-size: 30px 30px;
+    background-position: 0 0, 15px 15px;
+    color: #141414;
+    font-family: 'Space Grotesk', sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Syne', Impact, sans-serif;
+    letter-spacing: -0.03em;
+  }
+}
+
+/* Washi Tape styling */
+.washi-tape {
+  position: relative;
+  background: rgba(255, 240, 130, 0.85);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+  backdrop-filter: blur(2px);
+}
+
+.washi-tape::before,
+.washi-tape::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 8px;
+  background-size: 8px 8px;
+  background-repeat: repeat-y;
+}
+
+.washi-tape::before {
+  left: -4px;
+  background-image: radial-gradient(circle at 0 4px, transparent 3px, rgba(255, 240, 130, 0.85) 3px);
+}
+
+.washi-tape::after {
+  right: -4px;
+  background-image: radial-gradient(circle at 8px 4px, transparent 3px, rgba(255, 240, 130, 0.85) 3px);
+}
+
+.tape-pink {
+  background: rgba(255, 42, 133, 0.82) !important;
+}
+
+.tape-cyan {
+  background: rgba(0, 240, 255, 0.82) !important;
+}
+
+.tape-dark {
+  background: rgba(20, 20, 20, 0.88) !important;
+  color: #fff;
+}
+
+/* Ripped paper edge simulation */
+.ripped-edge {
+  clip-path: polygon(
+    0% 0%, 
+    100% 0%, 
+    100% calc(100% - 10px),
+    98% 100%, 96% calc(100% - 8px), 94% 100%, 92% calc(100% - 6px), 90% 100%,
+    88% calc(100% - 10px), 86% 100%, 84% calc(100% - 7px), 82% 100%, 80% calc(100% - 9px),
+    78% 100%, 76% calc(100% - 6px), 74% 100%, 72% calc(100% - 10px), 70% 100%,
+    68% calc(100% - 8px), 66% 100%, 64% calc(100% - 7px), 62% 100%, 60% calc(100% - 10px),
+    58% 100%, 56% calc(100% - 8px), 54% 100%, 52% calc(100% - 6px), 50% 100%,
+    48% calc(100% - 9px), 46% 100%, 44% calc(100% - 7px), 42% 100%, 40% calc(100% - 10px),
+    38% 100%, 36% calc(100% - 6px), 34% 100%, 32% calc(100% - 9px), 30% 100%,
+    28% calc(100% - 7px), 26% 100%, 24% calc(100% - 10px), 22% 100%, 20% calc(100% - 6px),
+    18% 100%, 16% calc(100% - 8px), 14% 100%, 12% calc(100% - 6px), 10% 100%,
+    8% calc(100% - 9px), 6% 100%, 4% calc(100% - 7px), 2% 100%, 0% calc(100% - 10px)
+  );
+}
+
+/* Rubber Stamp effect */
+.stamp-seal {
+  display: inline-block;
+  text-transform: uppercase;
+  font-family: 'Space Mono', monospace;
+  font-weight: 800;
+  border: 3px dashed currentColor;
+  border-radius: 6px;
+  padding: 0.25rem 0.75rem;
+  letter-spacing: 0.1em;
+  mask-image: radial-gradient(rgba(0,0,0,0.85) 60%, rgba(0,0,0,0.4) 100%);
+}
+
+/* Sticker with die-cut white border */
+.die-cut-sticker {
+  filter: drop-shadow(0 0 1px #fff) drop-shadow(0 0 2px #fff) drop-shadow(3px 3px 0px #141414);
+}
+
+/* Suspense Vignette */
+.suspense-vignette {
+  background: radial-gradient(circle, rgba(20,20,20,0.4) 0%, rgba(10,10,10,0.95) 100%);
+}
+
+/* Live Reaction Rising Animation */
+@keyframes reactionRise {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.5) rotate(-6deg);
+    opacity: 0;
+  }
+  15% {
+    transform: translate3d(0, -35px, 0) scale(1.15) rotate(4deg);
+    opacity: 1;
+  }
+  45% {
+    transform: translate3d(-12px, -130px, 0) scale(1.05) rotate(-3deg);
+    opacity: 1;
+  }
+  75% {
+    transform: translate3d(10px, -240px, 0) scale(1) rotate(4deg);
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate3d(-6px, -360px, 0) scale(0.85) rotate(-5deg);
+    opacity: 0;
+  }
+}
+
+.animate-reaction-rise {
+  animation: reactionRise 2.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
