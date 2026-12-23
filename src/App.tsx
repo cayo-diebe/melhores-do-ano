@@ -6,6 +6,7 @@ import { LobbyScreen } from './components/LobbyScreen';
 import { VotingCeremony } from './components/VotingCeremony';
 import { VotingCompleteScreen } from './components/VotingCompleteScreen';
 import { CategoryRevealShow } from './components/CategoryRevealShow';
+import { CommercialBreakScreen } from './components/CommercialBreakScreen';
 import { FinalPodium } from './components/FinalPodium';
 import { ReactionsBar } from './components/ReactionsBar';
 import { realtime } from './utils/realtime';
@@ -304,7 +305,8 @@ export function App() {
   const handleNextRevealCategory = () => {
     if (!participant?.isHost) return;
 
-    const nextRevealIdx = roomState.currentRevealCategoryIndex + 1;
+    const currentIdx = roomState.currentRevealCategoryIndex;
+    const nextRevealIdx = currentIdx + 1;
 
     if (nextRevealIdx >= categories.length) {
       // All reveals complete! Show Final Grand Podium
@@ -314,15 +316,39 @@ export function App() {
       };
       setRoomState(finishedState);
       realtime.broadcastState(finishedState);
+    } else if ((currentIdx + 1) % 2 === 0) {
+      // A cada 2 revelações, ativa o intervalo comercial sincronizado!
+      const commercialIdx = Math.floor(currentIdx / 2);
+      const commercialState: RoomState = {
+        ...roomState,
+        phase: 'REVEAL_COMMERCIAL',
+        currentCommercialIndex: commercialIdx,
+        currentRevealCategoryIndex: nextRevealIdx,
+      };
+      setRoomState(commercialState);
+      realtime.broadcastState(commercialState);
     } else {
       // Advance to next reveal category
       const nextCatRevealState: RoomState = {
         ...roomState,
+        phase: 'REVEAL_SUSPENSE',
         currentRevealCategoryIndex: nextRevealIdx,
       };
       setRoomState(nextCatRevealState);
       realtime.broadcastState(nextCatRevealState);
     }
+  };
+
+  // Host Action: Resume Reveal Show after Commercial Break
+  const handleResumeFromCommercial = () => {
+    if (!participant?.isHost) return;
+
+    const resumeState: RoomState = {
+      ...roomState,
+      phase: 'REVEAL_SUSPENSE',
+    };
+    setRoomState(resumeState);
+    realtime.broadcastState(resumeState);
   };
 
   // Host Action: Restart Everything
@@ -446,6 +472,17 @@ export function App() {
             isHost={participant.isHost}
             isLastCategory={isLastRevealCategory}
             onNextCategory={handleNextRevealCategory}
+          />
+        )}
+
+        {roomState.phase === 'REVEAL_COMMERCIAL' && (
+          <CommercialBreakScreen
+            commercialIndex={roomState.currentCommercialIndex ?? 0}
+            nextCategoryTitle={currentRevealCategory.title}
+            nextCategoryIndex={roomState.currentRevealCategoryIndex}
+            totalCategories={categories.length}
+            isHost={participant.isHost}
+            onResume={handleResumeFromCommercial}
           />
         )}
 

@@ -32,6 +32,7 @@ export type CeremonyPhase =
   | 'REVEAL_SUSPENSE'  // Drumroll & dramatic suspense for current reveal category
   | 'REVEAL_COUNTING'  // Point-by-point vote counting with dramatic sound
   | 'REVEAL_PODIUM'    // 3rd, 2nd, 1st place podium display for current category
+  | 'REVEAL_COMMERCIAL' // Commercial break after every 2 categories
   | 'FINISHED';        // All categories revealed, final grand poster
 
 export interface VoteRecord {
@@ -47,6 +48,7 @@ export interface RoomState {
   currentVotingCategoryIndex: number;
   currentRevealCategoryIndex: number;
   revealCountdown: number;
+  currentCommercialIndex?: number;
   // Category ID -> Array of votes
   votes: Record<string, VoteRecord[]>;
   // Category ID -> Winner Nominee ID

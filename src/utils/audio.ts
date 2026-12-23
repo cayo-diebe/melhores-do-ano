@@ -401,6 +401,39 @@ class SoundEffects {
     } catch {}
   }
 
+  // TV Commercial Break Jingle (Retro Broadcast bumper)
+  playCommercialJingle() {
+    try {
+      const ctx = this.getContext();
+      if (!ctx) return;
+      const notes = [
+        { f: 523.25, t: 0 },    // C5
+        { f: 659.25, t: 0.1 },  // E5
+        { f: 783.99, t: 0.2 },  // G5
+        { f: 1046.50, t: 0.3 }, // C6
+        { f: 880.00, t: 0.42 }, // A5
+        { f: 1046.50, t: 0.54 } // C6 (accent)
+      ];
+
+      notes.forEach(({ f, t }) => {
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(f, ctx.currentTime + t);
+
+        gain.gain.setValueAtTime(0.2, ctx.currentTime + t);
+        gain.gain.exponentialRampToValueAtTime(0.01, ctx.currentTime + t + 0.18);
+
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+
+        osc.start(ctx.currentTime + t);
+        osc.stop(ctx.currentTime + t + 0.2);
+      });
+    } catch {}
+  }
+
   // Reaction Sound Dispatcher
   playReactionSound(emoji: string) {
     switch (emoji) {
