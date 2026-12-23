@@ -44,7 +44,7 @@
         "id": "membro-matheus",
         "name": "Matheus",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/matheus.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
@@ -72,7 +72,7 @@
         "id": "membro-paulo",
         "name": "Paulo",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/paulo.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
       },
       {
@@ -86,7 +86,7 @@
         "id": "membro-ninho",
         "name": "Ninho",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/ninho.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
@@ -105,28 +105,32 @@
     "tag": "VEXAME",
     "nominees": [
       {
-        "id": "vexame-3",
-        "name": "Vexame 3",
-        "role": "Aguardando relatos",
-        "image": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=400&auto=format&fit=crop&q=80"
+        "id": "vexame-xixi-geladeira",
+        "name": "Xixi na Geladeira",
+        "role": "Confundiu a gaveta de legumes com a privada",
+        "image": "/photos/vexames/xixi-na-geladeira.png",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=XixiGeladeira&backgroundColor=FF2A85"
       },
       {
-        "id": "vexame-1",
-        "name": "Vexame 1",
-        "role": "Aguardando relatos",
-        "image": "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=400&auto=format&fit=crop&q=80"
+        "id": "vexame-nelson-maratoma",
+        "name": "Nelson Não Ir na Maratoma",
+        "role": "Dormiu com os anjos enquanto a tropa bebia",
+        "image": "/photos/vexames/nelson-maratoma.png",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=NelsonMaratoma&backgroundColor=FFD700"
       },
       {
-        "id": "vexame-4",
-        "name": "Vexame 4",
-        "role": "Aguardando relatos",
-        "image": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=400&auto=format&fit=crop&q=80"
+        "id": "vexame-veiga-mancada",
+        "name": "Veiga Dar Mancada",
+        "role": "Desculpa no WhatsApp de pijama no sofá",
+        "image": "/photos/vexames/veiga-mancada.png",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=VeigaMancada&backgroundColor=FF8800"
       },
       {
-        "id": "vexame-2",
-        "name": "Vexame 2",
-        "role": "Aguardando relatos",
-        "image": "https://images.unsplash.com/photo-1584441405886-bc91be61e56a?w=400&auto=format&fit=crop&q=80"
+        "id": "vexame-paulinho-maratoma",
+        "name": "Paulinho Abandonar a Maratoma",
+        "role": "Pediu arrego no meio da competição etílica",
+        "image": "/photos/paulo.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=PaulinhoMaratoma&backgroundColor=4ECDC4"
       }
     ]
   },
@@ -147,14 +151,14 @@
         "id": "membro-paulo",
         "name": "Paulo",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/paulo.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
       },
       {
         "id": "membro-ninho",
         "name": "Ninho",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/ninho.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
@@ -189,7 +193,7 @@
         "id": "membro-matheus",
         "name": "Matheus",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/matheus.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
@@ -236,28 +240,32 @@
     "tag": "REVELAÇÃO",
     "nominees": [
       {
-        "id": "rev-2",
-        "name": "Candidato 2",
-        "role": "Aguardando indicações",
-        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=80"
+        "id": "revelacao-victor-pai",
+        "name": "Victor Pai",
+        "role": "A paternidade que chocou o grupo",
+        "image": "/photos/victor.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=VictorPai&backgroundColor=A8FF3E"
       },
       {
-        "id": "rev-4",
-        "name": "Candidato 4",
-        "role": "Aguardando indicações",
-        "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&auto=format&fit=crop&q=80"
+        "id": "revelacao-matheus-solteiro",
+        "name": "Matheus Solteiro",
+        "role": "De volta à pista e no radar da resenha",
+        "image": "/photos/matheus.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=MatheusSolteiro&backgroundColor=00E5FF"
       },
       {
-        "id": "rev-3",
-        "name": "Candidato 3",
-        "role": "Aguardando indicações",
-        "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400&auto=format&fit=crop&q=80"
+        "id": "revelacao-nelson-namorando",
+        "name": "Nelson Namorando",
+        "role": "O fim de uma era de solteirice",
+        "image": "/photos/nelson.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=NelsonNamorando&backgroundColor=FFD700"
       },
       {
-        "id": "rev-1",
-        "name": "Candidato 1",
-        "role": "Aguardando indicações",
-        "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80"
+        "id": "revelacao-yuri-palmeirense",
+        "name": "Yuri Ser Palmeirense",
+        "role": "A saída do armário verde e branco",
+        "image": "/photos/yuri.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=YuriPalmeirense&backgroundColor=22FF88"
       }
     ]
   },
@@ -308,7 +316,7 @@
         "id": "membro-matheus",
         "name": "Matheus",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/matheus.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
@@ -357,14 +365,14 @@
         "id": "membro-ninho",
         "name": "Ninho",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/ninho.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
         "id": "membro-paulo",
         "name": "Paulo",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/paulo.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
       },
       {
@@ -400,7 +408,7 @@
         "id": "membro-ninho",
         "name": "Ninho",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/ninho.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
@@ -421,7 +429,7 @@
         "id": "membro-paulo",
         "name": "Paulo",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/paulo.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
       },
       {
@@ -435,7 +443,7 @@
         "id": "membro-matheus",
         "name": "Matheus",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/matheus.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
@@ -520,7 +528,7 @@
         "id": "membro-paulo",
         "name": "Paulo",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/paulo.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
       },
       {
@@ -541,7 +549,7 @@
         "id": "membro-matheus",
         "name": "Matheus",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/matheus.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
@@ -555,7 +563,7 @@
         "id": "membro-ninho",
         "name": "Ninho",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/ninho.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
@@ -588,28 +596,46 @@
     "tag": "ROLÊ",
     "nominees": [
       {
-        "id": "role-2",
-        "name": "Rolê 2",
-        "role": "Aguardando opções de rolê",
-        "image": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=400&auto=format&fit=crop&q=80"
+        "id": "role-30-bares",
+        "name": "30 Bares",
+        "role": "Maratona etílica lendária",
+        "image": "/photos/roles/30-bares.png",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=30Bares&backgroundColor=E6FF00"
       },
       {
-        "id": "role-3",
-        "name": "Rolê 3",
-        "role": "Aguardando opções de rolê",
-        "image": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400&auto=format&fit=crop&q=80"
+        "id": "role-aura-farming-sorocaba",
+        "name": "Aura Farming Sorocaba",
+        "role": "Farmando aura e resenha em Sorocaba",
+        "image": "/photos/roles/aura-farming.png",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=AuraSorocaba&backgroundColor=00F0FF"
       },
       {
-        "id": "role-4",
-        "name": "Rolê 4",
-        "role": "Aguardando opções de rolê",
-        "image": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=400&auto=format&fit=crop&q=80"
+        "id": "role-long-island",
+        "name": "Long Island",
+        "role": "O drink proibido que derrubou guerreiros",
+        "image": "/photos/roles/long-island.png",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=LongIsland&backgroundColor=FF2A85"
       },
       {
-        "id": "role-1",
-        "name": "Rolê 1",
-        "role": "Aguardando opções de rolê",
-        "image": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400&auto=format&fit=crop&q=80"
+        "id": "role-chacara-do-shio",
+        "name": "Chácara do Shio",
+        "role": "O clássico retiro da bagunça e churrasco",
+        "image": "/photos/roles/chacara-shio.png",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=ChacaraShio&backgroundColor=22FF88"
+      },
+      {
+        "id": "role-bar-augusta",
+        "name": "Bar Augusta",
+        "role": "Caos puro e noitada na Augusta",
+        "image": "/photos/roles/bar-augusta.png",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=BarAugusta&backgroundColor=9D00FF"
+      },
+      {
+        "id": "role-anime-arts",
+        "name": "Anime Arts",
+        "role": "Cultura geek, cosplay e risadas",
+        "image": "/photos/roles/anime-arts.png",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=AnimeArts&backgroundColor=FF5400"
       }
     ]
   },
@@ -630,7 +656,7 @@
         "id": "membro-matheus",
         "name": "Matheus",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/matheus.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
@@ -679,7 +705,7 @@
         "id": "membro-paulo",
         "name": "Paulo",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/paulo.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
       },
       {
@@ -693,7 +719,7 @@
         "id": "membro-ninho",
         "name": "Ninho",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/ninho.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
@@ -778,7 +804,7 @@
         "id": "membro-ninho",
         "name": "Ninho",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/ninho.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
@@ -792,14 +818,14 @@
         "id": "membro-paulo",
         "name": "Paulo",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/paulo.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
       },
       {
         "id": "membro-matheus",
         "name": "Matheus",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/matheus.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
@@ -828,7 +854,7 @@
         "id": "membro-ninho",
         "name": "Ninho",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/ninho.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
@@ -884,7 +910,7 @@
         "id": "membro-paulo",
         "name": "Paulo",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/paulo.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
       },
       {
@@ -898,7 +924,7 @@
         "id": "membro-matheus",
         "name": "Matheus",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/matheus.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
@@ -941,7 +967,7 @@
         "id": "membro-matheus",
         "name": "Matheus",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/matheus.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
@@ -955,7 +981,7 @@
         "id": "membro-ninho",
         "name": "Ninho",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/ninho.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
@@ -1004,7 +1030,7 @@
         "id": "membro-paulo",
         "name": "Paulo",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/paulo.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
       }
     ]
@@ -1040,7 +1066,7 @@
         "id": "membro-ninho",
         "name": "Ninho",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/ninho.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
@@ -1082,7 +1108,7 @@
         "id": "membro-paulo",
         "name": "Paulo",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/paulo.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
       },
       {
@@ -1096,7 +1122,7 @@
         "id": "membro-matheus",
         "name": "Matheus",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/matheus.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
@@ -1125,7 +1151,7 @@
         "id": "membro-ninho",
         "name": "Ninho",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/ninho.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
@@ -1181,14 +1207,14 @@
         "id": "membro-matheus",
         "name": "Matheus",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/matheus.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
         "id": "membro-paulo",
         "name": "Paulo",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/paulo.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
       },
       {
@@ -1259,14 +1285,14 @@
         "id": "membro-matheus",
         "name": "Matheus",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/matheus.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
         "id": "membro-ninho",
         "name": "Ninho",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/ninho.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
@@ -1280,7 +1306,7 @@
         "id": "membro-paulo",
         "name": "Paulo",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/paulo.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
       },
       {
@@ -1303,6 +1329,49 @@
         "role": "Fat Family",
         "image": "/photos/victor.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
+      }
+    ]
+  },
+  {
+    "id": "jogo-do-ano",
+    "title": "Jogo do Ano 🎮",
+    "subtitle": "O vício supremo que destruiu noites de sono, amizades e ranques.",
+    "tag": "GAMES",
+    "nominees": [
+      {
+        "id": "game-poketibia",
+        "name": "PokeTibia",
+        "role": "Catch 100x, shinies e nostalgia pura",
+        "image": "/photos/games/poketibia.png",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=PokeTibia&backgroundColor=FF5400"
+      },
+      {
+        "id": "game-lol",
+        "name": "LOL",
+        "role": "League of Legends: toxicidade e rage no Discord",
+        "image": "/photos/games/lol.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=LoL&backgroundColor=00F0FF"
+      },
+      {
+        "id": "game-csgo",
+        "name": "CS:GO",
+        "role": "Flash na cara do amigo e defuse no desespero",
+        "image": "/photos/games/csgo.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=CSGO&backgroundColor=E6FF00"
+      },
+      {
+        "id": "game-fortnite",
+        "name": "FORTNITE",
+        "role": "Construir um prédio em 2 segundos e dançar",
+        "image": "/photos/games/fortnite.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Fortnite&backgroundColor=9D00FF"
+      },
+      {
+        "id": "game-fart-together",
+        "name": "Fart Toguether",
+        "role": "Farm Together: plantar cenoura com os amigos",
+        "image": "/photos/games/fart-together.png",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=FartTogether&backgroundColor=22FF88"
       }
     ]
   }

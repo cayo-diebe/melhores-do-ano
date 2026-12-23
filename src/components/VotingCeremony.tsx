@@ -156,14 +156,23 @@ export const VotingCeremony: React.FC<VotingCeremonyProps> = ({
       {/* Nominees Grid (Entire card is clickable as the CTA) */}
       <div className={
         category.nominees.length === 2
-          ? "grid grid-cols-1 sm:grid-cols-2 max-w-xl mx-auto gap-4 mb-6"
-          : "grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2.5 md:gap-3.5 mb-6"
+          ? "grid grid-cols-1 sm:grid-cols-2 max-w-2xl mx-auto gap-5 md:gap-6 mb-8"
+          : category.nominees.length === 3
+          ? "grid grid-cols-1 sm:grid-cols-3 max-w-4xl mx-auto gap-4 md:gap-5 mb-8"
+          : category.nominees.length === 4
+          ? "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 max-w-6xl mx-auto gap-4 md:gap-5 mb-8"
+          : category.nominees.length === 5
+          ? "grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 max-w-7xl mx-auto gap-3 md:gap-4 mb-8"
+          : category.nominees.length === 6
+          ? "grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 max-w-7xl mx-auto gap-3 md:gap-4 mb-8"
+          : "grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-7 gap-2.5 md:gap-3.5 mb-6"
       }>
         {category.nominees.map((nominee, idx) => (
           <NomineeCard
             key={nominee.id}
             nominee={nominee}
             index={idx}
+            isLargeCard={category.nominees.length <= 6}
             isSelected={userVote?.nomineeId === nominee.id}
             disabled={!!userVote}
             onSelect={() => handleSelectCandidate(nominee)}

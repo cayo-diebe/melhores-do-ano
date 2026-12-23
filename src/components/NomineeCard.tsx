@@ -12,6 +12,7 @@ interface NomineeCardProps {
   totalVotes?: number;
   disabled?: boolean;
   showResults?: boolean;
+  isLargeCard?: boolean;
   onSelect?: () => void;
   index: number;
 }
@@ -24,6 +25,7 @@ export const NomineeCard: React.FC<NomineeCardProps> = ({
   totalVotes = 0,
   disabled = false,
   showResults = false,
+  isLargeCard = false,
   onSelect,
 }) => {
   const [imgError, setImgError] = useState(false);
@@ -68,7 +70,9 @@ export const NomineeCard: React.FC<NomineeCardProps> = ({
 
       {/* Main Card Frame */}
       <div
-        className={`bg-white border-2 border-black p-2 md:p-2.5 shadow-brutal flex flex-col justify-between h-full transition-all ${
+        className={`bg-white border-2 border-black ${
+          isLargeCard ? 'p-3 md:p-4 shadow-brutal-md' : 'p-2 md:p-2.5 shadow-brutal'
+        } flex flex-col justify-between h-full transition-all ${
           isWinner
             ? 'ring-3 ring-[#E6FF00] bg-[#FFFFF2]'
             : isSelected
@@ -79,7 +83,9 @@ export const NomineeCard: React.FC<NomineeCardProps> = ({
         }`}
       >
         {/* Photo Container */}
-        <div className="relative aspect-square w-full bg-[#EAE4D7] border border-black overflow-hidden mb-2 flex items-center justify-center">
+        <div className={`relative w-full bg-[#EAE4D7] border border-black overflow-hidden mb-2.5 flex items-center justify-center ${
+          isLargeCard ? 'aspect-[4/3] sm:aspect-square' : 'aspect-square'
+        }`}>
           <img
             src={candidateImg}
             alt={nominee.name}
@@ -103,17 +109,25 @@ export const NomineeCard: React.FC<NomineeCardProps> = ({
           )}
         </div>
 
-        {/* Candidate Typography: Crisp, clean, doesn't cut off normal names */}
-        <div className="mb-2 text-left">
+        {/* Candidate Typography */}
+        <div className="mb-2.5 text-left">
           <h3
-            className="font-sans font-bold text-xs sm:text-[13px] md:text-sm text-[#141414] leading-tight truncate tracking-tight"
+            className={`font-sans font-black text-[#141414] leading-snug tracking-normal ${
+              isLargeCard
+                ? 'text-sm sm:text-base md:text-lg line-clamp-2 min-h-[1.4em]'
+                : 'text-xs sm:text-[13px] md:text-sm truncate'
+            }`}
             title={nominee.name}
           >
             {nominee.name}
           </h3>
           {nominee.role && (
             <p
-              className="font-sans text-[11px] text-neutral-500 font-medium truncate leading-tight mt-0.5"
+              className={`font-sans text-neutral-600 font-medium leading-snug mt-1 ${
+                isLargeCard
+                  ? 'text-xs sm:text-sm line-clamp-2'
+                  : 'text-[11px] truncate mt-0.5'
+              }`}
               title={nominee.role}
             >
               {nominee.role}
@@ -140,17 +154,19 @@ export const NomineeCard: React.FC<NomineeCardProps> = ({
             </div>
           ) : (
             <div
-              className={`w-full py-1.5 px-2 font-sans font-black text-xs uppercase tracking-wider border border-black transition-all flex items-center justify-center gap-1.5 text-center ${
+              className={`w-full font-sans font-black uppercase tracking-wider border-2 border-black transition-all flex items-center justify-center gap-1.5 text-center ${
+                isLargeCard ? 'py-2.5 md:py-3 text-xs sm:text-sm shadow-brutal-sm' : 'py-1.5 px-2 text-xs shadow-brutal-sm'
+              } ${
                 isSelected
                   ? 'bg-[#22FF88] text-black shadow-none'
                   : disabled
                   ? 'bg-neutral-100 text-neutral-400 border-neutral-300'
-                  : 'bg-[#E6FF00] group-hover:bg-[#D5EE00] text-black shadow-brutal-sm active:translate-x-[1px] active:translate-y-[1px] active:shadow-none'
+                  : 'bg-[#E6FF00] group-hover:bg-[#D5EE00] text-black active:translate-x-[1px] active:translate-y-[1px] active:shadow-none'
               }`}
             >
               {isSelected ? (
                 <>
-                  <Check className="w-3.5 h-3.5 stroke-[3]" />
+                  <Check className="w-4 h-4 stroke-[3]" />
                   VOTADO
                 </>
               ) : (
