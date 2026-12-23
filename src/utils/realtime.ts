@@ -1,17 +1,31 @@
-import { joinRoom, selfId } from 'trystero/torrent';
+import { joinRoom, selfId } from 'trystero/nostr';
 import { RoomState, Participant, VoteRecord } from '../types';
 
-export const APP_ID = 'melhores-do-ano-2026-v1';
+export const APP_ID = 'melhores-do-ano-fat-family-2026';
+
+const NOSTR_RELAYS = [
+  'wss://relay.damus.io',
+  'wss://nos.lol',
+  'wss://relay.nostr.band',
+  'wss://nostr.mom',
+  'wss://relay.primal.net',
+  'wss://yabu.me/v2',
+  'wss://relay.fountain.fm',
+];
 
 export class RealtimeManager {
   private room: ReturnType<typeof joinRoom> | null = null;
   private broadcastChannel: BroadcastChannel | null = null;
+  private isHost: boolean = false;
+  private myProfile: Participant | null = null;
+  private latestState: RoomState | null = null;
 
   // Actions
-  private sendStateAction: ((data: RoomState) => void) | null = null;
-  private sendJoinAction: ((data: Participant) => void) | null = null;
+  private sendStateAction: ((data: RoomState, target?: string) => void) | null = null;
+  private sendJoinAction: ((data: Participant, target?: string) => void) | null = null;
   private sendVoteAction: ((data: { categoryId: string; vote: VoteRecord }) => void) | null = null;
   private sendReactionAction: ((data: { emoji: string; sender: string }) => void) | null = null;
+  private sendSyncReqAction: ((data: { voterId: string }, target?: string) => void) | null = null;
 
   // Listeners
   private onStateUpdateCb: ((state: RoomState) => void) | null = null;
@@ -19,11 +33,19 @@ export class RealtimeManager {
   private onParticipantLeaveCb: ((peerId: string) => void) | null = null;
   private onVoteReceivedCb: ((data: { categoryId: string; vote: VoteRecord }) => void) | null = null;
   private onReactionCb: ((data: { emoji: string; sender: string }) => void) | null = null;
+  private onSyncRequestCb: ((data: { voterId: string; peerId?: string }) => void) | null = null;
+  private onPeersChangeCb: ((count: number) => void) | null = null;
 
-  init(roomId: string, _isHost: boolean, myProfile: Participant) {
+  init(roomId: string, isHost: boolean, myProfile: Participant) {
+    this.isHost = isHost;
+    this.myProfile = { ...myProfile, peerId: selfId };
+
     // 1. Setup Local BroadcastChannel (immediate same-device multi-tab sync)
     if (typeof window !== 'undefined' && 'BroadcastChannel' in window) {
       try {
+        if (this.broadcastChannel) {
+          this.broadcastChannel.close();
+        }
         this.broadcastChannel = new BroadcastChannel(`mda_${roomId}`);
         this.broadcastChannel.onmessage = (event) => {
           const { type, payload } = event.data || {};
@@ -35,6 +57,8 @@ export class RealtimeManager {
             this.onVoteReceivedCb(payload);
           } else if (type === 'REACTION' && this.onReactionCb) {
             this.onReactionCb(payload);
+          } else if (type === 'SYNC_REQ' && this.isHost && this.latestState && this.sendStateAction) {
+            this.broadcastChannel?.postMessage({ type: 'STATE', payload: this.latestState });
           }
         };
       } catch (err) {
@@ -42,11 +66,21 @@ export class RealtimeManager {
       }
     }
 
-    // 2. Setup Trystero WebRTC Room Mesh
+    // 2. Setup Trystero Nostr WebRTC Mesh
     try {
-      this.room = joinRoom({ appId: APP_ID }, roomId);
+      if (this.room) {
+        this.room.leave();
+      }
 
-      // Register Trystero Actions
+      this.room = joinRoom(
+        {
+          appId: APP_ID,
+          relayUrls: NOSTR_RELAYS,
+        },
+        roomId
+      );
+
+      // Register Actions
       const [sendState, onState] = this.room.makeAction<any>('state');
       this.sendStateAction = sendState;
       onState((data: RoomState) => {
@@ -79,52 +113,135 @@ export class RealtimeManager {
         }
       });
 
-      // Peer connections
+      const [sendSyncReq, onSyncReq] = this.room.makeAction<any>('sync_req');
+      this.sendSyncReqAction = sendSyncReq;
+      onSyncReq((data: { voterId: string }, peerId: string) => {
+        if (this.onSyncRequestCb) {
+          this.onSyncRequestCb({ ...data, peerId });
+        }
+        // If Host, immediately respond with current state directly to requesting peer
+        if (this.isHost && this.latestState && this.sendStateAction) {
+          this.sendStateAction(this.latestState, peerId);
+        }
+      });
+
+      // Peer Connection Lifecycle
       this.room.onPeerJoin((peerId) => {
-        console.log('Peer connected over WebRTC:', peerId);
-        // Announce ourselves to newly joined peer
-        if (this.sendJoinAction) {
-          this.sendJoinAction(myProfile);
+        console.log(`[P2P] Peer connected: ${peerId}`);
+        this.notifyPeersChange();
+
+        // 1. Announce own identity to the newly connected peer
+        if (this.sendJoinAction && this.myProfile) {
+          this.sendJoinAction(this.myProfile, peerId);
+        }
+
+        // 2. If Host, instantly dispatch current authoritative state to the newly connected peer
+        if (this.isHost && this.latestState && this.sendStateAction) {
+          console.log(`[P2P Host] Transmitting current state directly to joined peer ${peerId}`);
+          this.sendStateAction(this.latestState, peerId);
+        }
+
+        // 3. If Voter, actively ask for the room state to catch up immediately
+        if (!this.isHost && this.sendSyncReqAction && this.myProfile) {
+          console.log(`[P2P Voter] Requesting state synchronization from ${peerId}`);
+          this.sendSyncReqAction({ voterId: this.myProfile.id }, peerId);
         }
       });
 
       this.room.onPeerLeave((peerId) => {
-        console.log('Peer disconnected:', peerId);
+        console.log(`[P2P] Peer disconnected: ${peerId}`);
+        this.notifyPeersChange();
         if (this.onParticipantLeaveCb) {
           this.onParticipantLeaveCb(peerId);
         }
       });
 
-      // Announce profile immediately
-      setTimeout(() => {
-        if (this.sendJoinAction) {
-          this.sendJoinAction(myProfile);
+      // Repeated initial presence broadcast
+      const announcePresence = () => {
+        if (this.sendJoinAction && this.myProfile) {
+          this.sendJoinAction(this.myProfile);
         }
-        this.broadcastChannel?.postMessage({ type: 'JOIN', payload: myProfile });
-      }, 500);
+        this.broadcastChannel?.postMessage({ type: 'JOIN', payload: this.myProfile });
+      };
+
+      // Announce right away and again after 1s & 2.5s to ensure discovery
+      setTimeout(announcePresence, 300);
+      setTimeout(announcePresence, 1200);
+      setTimeout(announcePresence, 2500);
+
+      // If voter, trigger sync request
+      if (!this.isHost) {
+        setTimeout(() => this.requestSync(), 600);
+        setTimeout(() => this.requestSync(), 2000);
+      }
 
     } catch (err) {
-      console.warn('Trystero WebRTC initialization note:', err);
+      console.warn('Realtime WebRTC initialization error:', err);
     }
+  }
+
+  setHost(isHost: boolean) {
+    this.isHost = isHost;
+  }
+
+  setLatestState(state: RoomState) {
+    this.latestState = state;
   }
 
   getSelfId(): string {
     return selfId;
   }
 
+  getConnectedPeersCount(): number {
+    if (!this.room) return 0;
+    try {
+      const peers = this.room.getPeers();
+      return Object.keys(peers).length;
+    } catch {
+      return 0;
+    }
+  }
+
+  private notifyPeersChange() {
+    if (this.onPeersChangeCb) {
+      this.onPeersChangeCb(this.getConnectedPeersCount());
+    }
+  }
+
   // Emitter methods
   broadcastState(state: RoomState) {
+    this.latestState = state;
     if (this.sendStateAction) {
       this.sendStateAction(state);
     }
     this.broadcastChannel?.postMessage({ type: 'STATE', payload: state });
   }
 
+  // Burst broadcast to overcome transient mobile packet loss during phase/turn transitions
+  burstBroadcastState(state: RoomState) {
+    this.broadcastState(state);
+    // Burst retries over the next 1.2 seconds
+    setTimeout(() => this.broadcastState(state), 200);
+    setTimeout(() => this.broadcastState(state), 550);
+    setTimeout(() => this.broadcastState(state), 1100);
+  }
+
   broadcastJoin(profile: Participant) {
+    this.myProfile = { ...profile, peerId: selfId };
     if (this.sendJoinAction) {
-      this.sendJoinAction(profile);
+      this.sendJoinAction(this.myProfile);
     }
-    this.broadcastChannel?.postMessage({ type: 'JOIN', payload: profile });
+    this.broadcastChannel?.postMessage({ type: 'JOIN', payload: this.myProfile });
+  }
+
+  requestSync() {
+    if (this.myProfile && this.sendSyncReqAction) {
+      this.sendSyncReqAction({ voterId: this.myProfile.id });
+    }
+    this.broadcastChannel?.postMessage({
+      type: 'SYNC_REQ',
+      payload: { voterId: this.myProfile?.id },
+    });
   }
 
   castVote(categoryId: string, vote: VoteRecord) {
@@ -162,13 +279,29 @@ export class RealtimeManager {
     this.onReactionCb = cb;
   }
 
+  onSyncRequest(cb: (data: { voterId: string; peerId?: string }) => void) {
+    this.onSyncRequestCb = cb;
+  }
+
+  onPeersChange(cb: (count: number) => void) {
+    this.onPeersChangeCb = cb;
+  }
+
   leave() {
     if (this.room) {
-      this.room.leave();
+      try {
+        this.room.leave();
+      } catch (e) {
+        console.warn('Error leaving room:', e);
+      }
       this.room = null;
     }
     if (this.broadcastChannel) {
-      this.broadcastChannel.close();
+      try {
+        this.broadcastChannel.close();
+      } catch (e) {
+        console.warn('Error closing broadcast channel:', e);
+      }
       this.broadcastChannel = null;
     }
   }

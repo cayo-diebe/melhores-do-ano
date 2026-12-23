@@ -24,6 +24,7 @@ export interface Participant {
   avatar: string;
   isHost: boolean;
   joinedAt: number;
+  peerId?: string;
 }
 
 export type CeremonyPhase = 
@@ -57,4 +58,6 @@ export interface RoomState {
   // Category ID -> Winner Nominee ID
   winners: Record<string, string>;
   createdAt: number;
+  version?: number;
+  updatedAt?: number;
 }

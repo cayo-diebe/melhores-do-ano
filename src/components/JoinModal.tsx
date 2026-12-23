@@ -17,7 +17,12 @@ export const JoinModal: React.FC<JoinModalProps> = ({
   const [mode, setMode] = useState<'JOIN' | 'CREATE'>(initialRoomId ? 'JOIN' : 'JOIN');
   const [roomId, setRoomId] = useState(initialRoomId || '');
   const [password, setPassword] = useState('');
-  const [name, setName] = useState('');
+  const [name, setName] = useState(() => {
+    if (typeof window !== 'undefined') {
+      return localStorage.getItem('mda_last_user_name') || '';
+    }
+    return '';
+  });
   const [error, setError] = useState('');
 
   const handleSubmit = (e: React.FormEvent) => {

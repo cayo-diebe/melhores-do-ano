@@ -1,8 +1,8 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useRef } from 'react';
 import { Category, VoteRecord, Nominee } from '../types';
 import { NomineeCard } from './NomineeCard';
 import { Tape } from './CollageElements';
-import { FastForward, CheckCircle2, Users, Clock, Check, X } from 'lucide-react';
+import { FastForward, CheckCircle2, Users, Clock, Check, X, Loader2 } from 'lucide-react';
 import { sound } from '../utils/audio';
 
 interface VotingCeremonyProps {
@@ -29,25 +29,35 @@ export const VotingCeremony: React.FC<VotingCeremonyProps> = ({
   onAdvanceTurn,
 }) => {
   const [candidateToConfirm, setCandidateToConfirm] = useState<Nominee | null>(null);
+  const [isAdvancing, setIsAdvancing] = useState(false);
+
+  // Keep a stable ref for onAdvanceTurn so auto-advance doesn't get cancelled by re-renders
+  const advanceTurnRef = useRef(onAdvanceTurn);
+  advanceTurnRef.current = onAdvanceTurn;
 
   const userVote = votes.find((v) => v.voterId === currentUserId);
   const totalVotesCast = votes.length;
   const effectiveVoters = Math.max(participantsCount, 1);
   const allHaveVoted = totalVotesCast >= effectiveVoters;
 
-  // Auto-advance when all connected participants have voted
+  // Auto-advance when all connected participants have voted (stable timer)
   useEffect(() => {
     if (allHaveVoted && isHost) {
       const timer = setTimeout(() => {
-        onAdvanceTurn();
+        advanceTurnRef.current();
       }, 1500);
       return () => clearTimeout(timer);
     }
-  }, [allHaveVoted, isHost, onAdvanceTurn]);
+  }, [allHaveVoted, isHost]);
 
   const handleManualAdvance = () => {
+    if (isAdvancing) return;
+    setIsAdvancing(true);
     sound.playClick();
-    onAdvanceTurn();
+    advanceTurnRef.current();
+    setTimeout(() => {
+      setIsAdvancing(false);
+    }, 1200);
   };
 
   const handleSelectCandidate = (nominee: Nominee) => {
@@ -258,11 +268,23 @@ export const VotingCeremony: React.FC<VotingCeremonyProps> = ({
           </span>
           <button
             onClick={handleManualAdvance}
-            className="py-2 px-4 bg-[#FF2A85] hover:bg-[#E01C72] text-white font-sans font-black text-xs uppercase tracking-wider border border-black shadow-brutal-sm active:translate-x-[1px] active:translate-y-[1px] active:shadow-none flex items-center gap-1.5 transition-all"
-            title="Encerra o turno atual e avança"
+            disabled={isAdvancing}
+            className={`py-2 px-4 bg-[#FF2A85] hover:bg-[#E01C72] text-white font-sans font-black text-xs uppercase tracking-wider border border-black shadow-brutal-sm active:translate-x-[1px] active:translate-y-[1px] active:shadow-none flex items-center gap-1.5 transition-all ${
+              isAdvancing ? 'opacity-80 cursor-wait' : ''
+            }`}
+            title="Encerra o turno atual e avança para todos"
           >
-            <FastForward className="w-3.5 h-3.5 fill-current" />
-            ENCERRAR TURNO
+            {isAdvancing ? (
+              <>
+                <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                AVANÇANDO...
+              </>
+            ) : (
+              <>
+                <FastForward className="w-3.5 h-3.5 fill-current" />
+                ENCERRAR TURNO
+              </>
+            )}
           </button>
         </div>
       )}
