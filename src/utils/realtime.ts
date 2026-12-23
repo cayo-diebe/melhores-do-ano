@@ -1,16 +1,23 @@
 import { joinRoom, selfId } from 'trystero/nostr';
 import { RoomState, Participant, VoteRecord } from '../types';
 
-export const APP_ID = 'melhores-do-ano-fat-family-2026';
+export const APP_ID = 'melhores-do-ano-2026-v1';
 
 const NOSTR_RELAYS = [
   'wss://relay.damus.io',
   'wss://nos.lol',
-  'wss://relay.nostr.band',
-  'wss://nostr.mom',
   'wss://relay.primal.net',
+  'wss://nostr.mom',
   'wss://yabu.me/v2',
-  'wss://relay.fountain.fm',
+];
+
+const ICE_SERVERS = [
+  { urls: 'stun:stun.l.google.com:19302' },
+  { urls: 'stun:stun1.l.google.com:19302' },
+  { urls: 'stun:stun2.l.google.com:19302' },
+  { urls: 'stun:stun.cloudflare.com:3478' },
+  { urls: 'stun:global.stun.twilio.com:3478' },
+  { urls: 'stun:stun.services.mozilla.com' },
 ];
 
 export class RealtimeManager {
@@ -35,6 +42,7 @@ export class RealtimeManager {
   private onReactionCb: ((data: { emoji: string; sender: string }) => void) | null = null;
   private onSyncRequestCb: ((data: { voterId: string; peerId?: string }) => void) | null = null;
   private onPeersChangeCb: ((count: number) => void) | null = null;
+  private peerPollInterval: any = null;
 
   init(roomId: string, isHost: boolean, myProfile: Participant) {
     this.isHost = isHost;
@@ -76,6 +84,9 @@ export class RealtimeManager {
         {
           appId: APP_ID,
           relayUrls: NOSTR_RELAYS,
+          rtcConfig: {
+            iceServers: ICE_SERVERS,
+          },
         },
         roomId
       );
@@ -168,6 +179,14 @@ export class RealtimeManager {
       setTimeout(announcePresence, 300);
       setTimeout(announcePresence, 1200);
       setTimeout(announcePresence, 2500);
+
+      // Continuous peer status checker
+      if (this.peerPollInterval) {
+        clearInterval(this.peerPollInterval);
+      }
+      this.peerPollInterval = setInterval(() => {
+        this.notifyPeersChange();
+      }, 1000);
 
       // If voter, trigger sync request
       if (!this.isHost) {
@@ -288,6 +307,10 @@ export class RealtimeManager {
   }
 
   leave() {
+    if (this.peerPollInterval) {
+      clearInterval(this.peerPollInterval);
+      this.peerPollInterval = null;
+    }
     if (this.room) {
       try {
         this.room.leave();

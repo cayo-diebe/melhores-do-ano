@@ -700,9 +700,29 @@ export function App() {
                 <span className="font-mono text-[10px] text-neutral-500 uppercase font-bold tracking-wider">
                   Sala #{roomId} • {participant.isHost ? 'Host / Apresentador' : 'Votante'}
                 </span>
-                <span className="inline-flex items-center gap-1 font-mono text-[10px] bg-[#EFE9DF] border border-black/50 px-1.5 py-0.2 rounded-xs font-bold text-neutral-700">
-                  <Radio className="w-2.5 h-2.5 text-[#22FF88] animate-pulse" />
-                  {peerCount > 0 ? `${peerCount} online` : 'Conectando rede...'}
+                <span
+                  onClick={handleManualSync}
+                  className="inline-flex items-center gap-1 font-mono text-[10px] bg-[#EFE9DF] border border-black/50 px-1.5 py-0.2 rounded-xs font-bold text-neutral-700 cursor-pointer hover:bg-[#E6FF00] transition-colors"
+                  title="Clique para forçar sincronização imediata"
+                >
+                  <Radio
+                    className={`w-2.5 h-2.5 ${
+                      peerCount > 0 || participant.isHost
+                        ? 'text-[#22FF88]'
+                        : roomState.roomId && roomState.createdAt
+                        ? 'text-[#00F0FF]'
+                        : 'text-[#FF9900] animate-pulse'
+                    }`}
+                  />
+                  {participant.isHost
+                    ? peerCount > 0
+                      ? `${peerCount} votante(s) conectado(s)`
+                      : 'Aguardando votantes'
+                    : peerCount > 0
+                    ? `🟢 Conectado ao Host (${peerCount})`
+                    : roomState.roomId && roomState.createdAt
+                    ? '🟢 Sincronizado'
+                    : '🟡 Conectando rede...'}
                 </span>
               </div>
             </div>
