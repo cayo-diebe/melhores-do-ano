@@ -70,57 +70,95 @@ export const VotingCeremony: React.FC<VotingCeremonyProps> = ({
 
   return (
     <div className="w-full max-w-7xl mx-auto px-3 py-4 pb-24 relative">
-      {/* Refined Compact Category Header */}
-      <div className="bg-[#FFFDF9] border-2 border-black p-3 md:p-4 shadow-brutal mb-4">
-        <div className="flex flex-wrap items-center justify-between gap-2.5">
-          {/* Title & Badges */}
+      {/* Refined High-Impact Category Header */}
+      <div className="bg-[#FFFDF9] border-3 border-black p-4 md:p-5 shadow-brutal mb-5 relative overflow-hidden">
+        {/* Top Meta Bar: Category Index & Live Status Badges */}
+        <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b-2 border-dashed border-neutral-300">
           <div className="flex items-center gap-2 flex-wrap">
-            <span className="bg-[#E6FF00] text-black font-mono font-black text-xs px-2.5 py-1 border border-black uppercase shadow-brutal-sm">
+            <span className="bg-[#E6FF00] text-black font-mono font-black text-xs md:text-sm px-3 py-1 border-2 border-black uppercase shadow-brutal-sm tracking-wider">
               CATEGORIA {categoryIndex + 1}/{totalCategories}
             </span>
             {category.tag && (
-              <span className="bg-[#141414] text-white font-mono font-bold text-[11px] px-2 py-1 uppercase shadow-brutal-sm">
+              <span className="bg-[#141414] text-white font-mono font-black text-xs px-3 py-1 uppercase shadow-brutal-sm tracking-wider border-2 border-black">
                 {category.tag}
               </span>
             )}
-            <h1 className="font-display font-black text-xl md:text-2xl text-[#141414] leading-tight ml-1">
-              {category.title}
-            </h1>
           </div>
 
-          {/* Turn Status Badges */}
-          <div className="flex items-center gap-2 text-xs font-mono font-bold">
-            <div className="bg-[#EFE9DF] border border-black px-2.5 py-1 flex items-center gap-1.5 shadow-brutal-sm">
-              <Users className="w-3.5 h-3.5" />
+          <div className="flex items-center gap-2 text-xs font-mono font-bold flex-wrap">
+            {/* Total Votes Counter */}
+            <div className="bg-[#FAF7EE] border-2 border-black px-3 py-1 flex items-center gap-1.5 shadow-brutal-sm">
+              <Users className="w-4 h-4 text-black" />
               <span>
-                {totalVotesCast}/{effectiveVoters} votos
+                <strong className="font-black text-black">{totalVotesCast}/{effectiveVoters}</strong> votos
               </span>
             </div>
 
+            {/* User Vote Status */}
             {userVote ? (
-              <span className="bg-[#22FF88] border border-black px-2.5 py-1 text-black flex items-center gap-1 shadow-brutal-sm font-bold">
-                <CheckCircle2 className="w-3.5 h-3.5" />
-                Voto computado
+              <span className="bg-[#22FF88] text-black border-2 border-black px-3 py-1 flex items-center gap-1.5 shadow-brutal-sm font-black uppercase tracking-wider">
+                <CheckCircle2 className="w-4 h-4 stroke-[2.5]" />
+                Voto Registrado
               </span>
             ) : (
-              <span className="bg-[#FF2A85] text-white border border-black px-2.5 py-1 animate-pulse flex items-center gap-1 shadow-brutal-sm font-bold">
-                <Clock className="w-3.5 h-3.5" />
+              <span className="bg-[#FF2A85] text-white border-2 border-black px-3 py-1 animate-pulse flex items-center gap-1.5 shadow-brutal-sm font-black uppercase tracking-wider">
+                <Clock className="w-4 h-4 stroke-[2.5]" />
                 Aguardando seu voto
               </span>
             )}
           </div>
         </div>
 
-        {/* Subtitle */}
-        {category.subtitle && (
-          <p className="font-serif italic text-xs md:text-sm text-neutral-600 mt-1.5 pl-0.5">
-            "{category.subtitle}"
-          </p>
-        )}
+        {/* Main Title & Description Row */}
+        <div className="pt-3.5">
+          <h1 className="font-display font-black text-2xl sm:text-3xl md:text-4xl text-[#141414] tracking-normal leading-snug mb-2">
+            {category.title}
+          </h1>
+
+          {/* Editorial Subtitle Box */}
+          {category.subtitle && (
+            <div className="inline-flex items-center gap-2 bg-[#FAF7EE] border-2 border-black/80 px-3.5 py-2 text-neutral-800 shadow-brutal-sm text-xs sm:text-sm font-sans font-semibold leading-relaxed">
+              <span className="text-[#FF2A85] font-black text-base select-none">“</span>
+              <span>{category.subtitle}</span>
+              <span className="text-[#FF2A85] font-black text-base select-none">”</span>
+            </div>
+          )}
+
+          {/* Featured Image for Special Categories (e.g. Tamaê) */}
+          {category.image && (
+            <div className="mt-4 flex flex-col sm:flex-row items-center gap-4 bg-[#FAF7EE] border-2 border-black p-3.5 shadow-brutal-sm">
+              <div className="relative w-28 h-28 sm:w-32 sm:h-32 flex-shrink-0 bg-white border-2 border-black p-1.5 shadow-brutal-sm transform rotate-[-1deg]">
+                <img
+                  src={category.image}
+                  alt="Foto do Candidato Tamaê"
+                  className="w-full h-full object-cover border border-black"
+                />
+                <span className="absolute -top-2.5 left-1/2 -translate-x-1/2 bg-[#E6FF00] text-black text-[10px] font-mono font-black px-2 border border-black uppercase shadow-xs">
+                  TAMAÊ
+                </span>
+              </div>
+              <div className="text-center sm:text-left">
+                <span className="inline-block bg-[#141414] text-[#E6FF00] font-mono text-[10px] font-black px-2 py-0.5 uppercase mb-1">
+                  CANDIDATO EM ANÁLISE
+                </span>
+                <h3 className="font-display font-black text-lg text-black leading-tight">
+                  Votação Oficial: Inclusão do Tamaê
+                </h3>
+                <p className="font-sans text-xs text-neutral-600 mt-1 max-w-md">
+                  A Fat Family deve consagrar o Tamaê como novo membro do grupo? Escolha seu voto abaixo.
+                </p>
+              </div>
+            </div>
+          )}
+        </div>
       </div>
 
       {/* Nominees Grid (Entire card is clickable as the CTA) */}
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2.5 md:gap-3.5 mb-6">
+      <div className={
+        category.nominees.length === 2
+          ? "grid grid-cols-1 sm:grid-cols-2 max-w-xl mx-auto gap-4 mb-6"
+          : "grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2.5 md:gap-3.5 mb-6"
+      }>
         {category.nominees.map((nominee, idx) => (
           <NomineeCard
             key={nominee.id}

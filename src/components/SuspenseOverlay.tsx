@@ -47,7 +47,7 @@ export const SuspenseOverlay: React.FC<SuspenseOverlayProps> = ({
       <div className="relative my-6 flex items-center justify-center">
         {countdown > 0 ? (
           <div className="w-36 h-36 md:w-48 md:h-48 rounded-full border-4 border-[#E6FF00] bg-black/60 shadow-[0_0_50px_rgba(230,255,0,0.6)] flex items-center justify-center transform animate-pulse">
-            <span className="font-display font-black text-7xl md:text-9xl text-[#E6FF00] tracking-tighter">
+            <span className="font-display font-black text-7xl md:text-9xl text-[#E6FF00] tracking-normal leading-none">
               {countdown}
             </span>
           </div>

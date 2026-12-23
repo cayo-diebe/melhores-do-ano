@@ -13,6 +13,7 @@ export interface Category {
   title: string;
   subtitle?: string;
   tag?: string;
+  image?: string;
   accentColor?: string;
   nominees: Nominee[];
 }
@@ -49,6 +50,8 @@ export interface RoomState {
   currentRevealCategoryIndex: number;
   revealCountdown: number;
   currentCommercialIndex?: number;
+  // Authoritative participant list synced across all 10+ devices
+  participants?: Participant[];
   // Category ID -> Array of votes
   votes: Record<string, VoteRecord[]>;
   // Category ID -> Winner Nominee ID

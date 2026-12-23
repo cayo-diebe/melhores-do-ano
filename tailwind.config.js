@@ -34,9 +34,9 @@ export default {
         'brutal-white': '4px 4px 0px #FFFFFF',
       },
       fontFamily: {
-        sans: ['Space Grotesk', 'Impact', 'Trebuchet MS', 'sans-serif'],
+        sans: ['Space Grotesk', 'Trebuchet MS', 'sans-serif'],
         mono: ['Space Mono', 'Courier New', 'monospace'],
-        display: ['Syne', 'Impact', 'sans-serif'],
+        display: ['Space Grotesk', 'Impact', 'sans-serif'],
         serif: ['Playfair Display', 'Georgia', 'serif'],
         marker: ['Permanent Marker', 'Caveat', 'cursive'],
       },

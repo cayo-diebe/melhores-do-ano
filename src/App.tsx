@@ -67,25 +67,48 @@ export function App() {
     // Listen for state updates from Host
     realtime.onStateUpdate((newState) => {
       setRoomState(newState);
+      if (newState.participants && newState.participants.length > 0) {
+        setParticipants(newState.participants);
+      }
     });
 
     // Listen for participant joins
     realtime.onParticipantJoin((newParticipant) => {
-      setParticipants((prev) => {
-        if (prev.some((p) => p.id === newParticipant.id)) return prev;
-        if (prev.length >= 10 && !newParticipant.isHost) return prev;
-        return [...prev, newParticipant];
-      });
-
-      // If we are Host, broadcast current state to newly joined peer
       if (participantRef.current?.isHost) {
-        realtime.broadcastState(stateRef.current);
+        setRoomState((prevState) => {
+          const currentList = prevState.participants || [];
+          if (currentList.some((p) => p.id === newParticipant.id)) {
+            realtime.broadcastState(prevState);
+            return prevState;
+          }
+          const updatedList = [...currentList, newParticipant];
+          setParticipants(updatedList);
+          const updatedState = {
+            ...prevState,
+            participants: updatedList,
+          };
+          realtime.broadcastState(updatedState);
+          return updatedState;
+        });
+      } else {
+        setParticipants((prev) => {
+          if (prev.some((p) => p.id === newParticipant.id)) return prev;
+          return [...prev, newParticipant];
+        });
       }
     });
 
     // Listen for participant leaves
     realtime.onParticipantLeave((peerId) => {
       setParticipants((prev) => prev.filter((p) => p.id !== peerId));
+      if (participantRef.current?.isHost) {
+        setRoomState((prevState) => {
+          const updatedList = (prevState.participants || []).filter((p) => p.id !== peerId);
+          const updated = { ...prevState, participants: updatedList };
+          realtime.broadcastState(updated);
+          return updated;
+        });
+      }
     });
 
     // Listen for votes (Host receives and tallies)
@@ -117,6 +140,37 @@ export function App() {
     };
   }, [roomId, participant]);
 
+  // Host Heartbeat: guarantees all 10+ devices stay in continuous sync
+  useEffect(() => {
+    if (!participant?.isHost || !roomId) return;
+
+    const interval = setInterval(() => {
+      if (stateRef.current && stateRef.current.roomId) {
+        realtime.broadcastState(stateRef.current);
+      }
+    }, 2500);
+
+    return () => clearInterval(interval);
+  }, [participant?.isHost, roomId]);
+
+  // Re-sync on phone wake / tab visibility return
+  useEffect(() => {
+    if (!participant || !roomId) return;
+
+    const handleVisibility = () => {
+      if (document.visibilityState === 'visible') {
+        if (!participant.isHost) {
+          realtime.broadcastJoin(participant);
+        } else if (stateRef.current) {
+          realtime.broadcastState(stateRef.current);
+        }
+      }
+    };
+
+    document.addEventListener('visibilitychange', handleVisibility);
+    return () => document.removeEventListener('visibilitychange', handleVisibility);
+  }, [participant, roomId]);
+
   // Host Action: Create Room
   const handleCreateRoom = (password: string, hostName: string, avatar: string): boolean => {
     if (password !== DEFAULT_HOST_PASSWORD) {
@@ -138,6 +192,7 @@ export function App() {
       currentVotingCategoryIndex: 0,
       currentRevealCategoryIndex: 0,
       revealCountdown: 3,
+      participants: [hostProfile],
       votes: {},
       winners: {},
       createdAt: Date.now(),
@@ -190,7 +245,15 @@ export function App() {
       joinedAt: Date.now() + i,
     }));
 
-    setParticipants((prev) => [...prev, ...newSimulated]);
+    setParticipants((prev) => {
+      const updatedList = [...prev, ...newSimulated];
+      setRoomState((prevState) => {
+        const updated = { ...prevState, participants: updatedList };
+        realtime.broadcastState(updated);
+        return updated;
+      });
+      return updatedList;
+    });
   };
 
   // Host Action: Start Ceremony (transition from LOBBY to VOTING)
@@ -397,7 +460,7 @@ export function App() {
               <Trophy className="w-5 h-5 text-black" />
             </div>
             <div>
-              <span className="font-display font-black text-base md:text-lg tracking-tight leading-none block">
+              <span className="font-display font-black text-base md:text-lg tracking-normal leading-snug block">
                 MELHORES DO ANO FAT FAMILY
               </span>
               <span className="font-mono text-[10px] text-neutral-500 uppercase font-bold tracking-wider">

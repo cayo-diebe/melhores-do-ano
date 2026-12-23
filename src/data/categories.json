@@ -1,16 +1,592 @@
 [
   {
-    "id": "melhor-role",
-    "title": "Melhor Rolê 🎉",
-    "subtitle": "O evento, festa ou rolê mais memorável do ano.",
-    "tag": "ROLÊS",
+    "id": "previsao-pai-do-ano-2027",
+    "title": "Previsão Pai do Ano de 2027 🔮",
+    "subtitle": "A profecia da cegonha: quem tem 99% de chance de encomendar um herdeiro até 2027.",
+    "tag": "PREVISÃO",
     "nominees": [
       {
-        "id": "role-1",
-        "name": "Rolê 1",
-        "role": "Aguardando opções de rolê",
-        "image": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400&auto=format&fit=crop&q=80"
+        "id": "membro-yuri",
+        "name": "Yuri",
+        "role": "Fat Family",
+        "image": "/photos/yuri.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
       },
+      {
+        "id": "membro-cayo",
+        "name": "Cayo",
+        "role": "Fat Family",
+        "image": "/photos/cayo.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
+      },
+      {
+        "id": "membro-hermes",
+        "name": "Hermes",
+        "role": "Fat Family",
+        "image": "/photos/hermes.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
+      },
+      {
+        "id": "membro-cossari",
+        "name": "Cossari",
+        "role": "Fat Family",
+        "image": "/photos/cossari.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
+      },
+      {
+        "id": "membro-custodio",
+        "name": "Custódio",
+        "role": "Fat Family",
+        "image": "/photos/custodio.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
+      },
+      {
+        "id": "membro-matheus",
+        "name": "Matheus",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
+      },
+      {
+        "id": "membro-nelson",
+        "name": "Nelson",
+        "role": "Fat Family",
+        "image": "/photos/nelson.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
+      },
+      {
+        "id": "membro-victor",
+        "name": "Victor",
+        "role": "Fat Family",
+        "image": "/photos/victor.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
+      },
+      {
+        "id": "membro-leony",
+        "name": "Leony",
+        "role": "Fat Family",
+        "image": "/photos/leony.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
+      },
+      {
+        "id": "membro-paulo",
+        "name": "Paulo",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
+      },
+      {
+        "id": "membro-leonardo-veiga",
+        "name": "Leonardo Veiga",
+        "role": "Fat Family",
+        "image": "/photos/veiga.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
+      },
+      {
+        "id": "membro-ninho",
+        "name": "Ninho",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
+      },
+      {
+        "id": "membro-gabriel",
+        "name": "Gabriel",
+        "role": "Fat Family",
+        "image": "/photos/deco.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
+      }
+    ]
+  },
+  {
+    "id": "maior-vexame",
+    "title": "Maior Vexame 🤡",
+    "subtitle": "A vergonha alheia suprema: aquele mico histórico que vai ser zoado até a eternidade.",
+    "tag": "VEXAME",
+    "nominees": [
+      {
+        "id": "vexame-3",
+        "name": "Vexame 3",
+        "role": "Aguardando relatos",
+        "image": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=400&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "vexame-1",
+        "name": "Vexame 1",
+        "role": "Aguardando relatos",
+        "image": "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=400&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "vexame-4",
+        "name": "Vexame 4",
+        "role": "Aguardando relatos",
+        "image": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=400&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "vexame-2",
+        "name": "Vexame 2",
+        "role": "Aguardando relatos",
+        "image": "https://images.unsplash.com/photo-1584441405886-bc91be61e56a?w=400&auto=format&fit=crop&q=80"
+      }
+    ]
+  },
+  {
+    "id": "lenda-urbana",
+    "title": "Lenda Urbana 👻",
+    "subtitle": "Membro fantasma: todo mundo jura de pé junto que existe, mas nunca cola nos rolês.",
+    "tag": "FANTASMA",
+    "nominees": [
+      {
+        "id": "membro-cossari",
+        "name": "Cossari",
+        "role": "Fat Family",
+        "image": "/photos/cossari.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
+      },
+      {
+        "id": "membro-paulo",
+        "name": "Paulo",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
+      },
+      {
+        "id": "membro-ninho",
+        "name": "Ninho",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
+      },
+      {
+        "id": "membro-leony",
+        "name": "Leony",
+        "role": "Fat Family",
+        "image": "/photos/leony.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
+      },
+      {
+        "id": "membro-cayo",
+        "name": "Cayo",
+        "role": "Fat Family",
+        "image": "/photos/cayo.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
+      },
+      {
+        "id": "membro-leonardo-veiga",
+        "name": "Leonardo Veiga",
+        "role": "Fat Family",
+        "image": "/photos/veiga.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
+      },
+      {
+        "id": "membro-hermes",
+        "name": "Hermes",
+        "role": "Fat Family",
+        "image": "/photos/hermes.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
+      },
+      {
+        "id": "membro-matheus",
+        "name": "Matheus",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
+      },
+      {
+        "id": "membro-victor",
+        "name": "Victor",
+        "role": "Fat Family",
+        "image": "/photos/victor.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
+      },
+      {
+        "id": "membro-custodio",
+        "name": "Custódio",
+        "role": "Fat Family",
+        "image": "/photos/custodio.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
+      },
+      {
+        "id": "membro-gabriel",
+        "name": "Gabriel",
+        "role": "Fat Family",
+        "image": "/photos/deco.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
+      },
+      {
+        "id": "membro-nelson",
+        "name": "Nelson",
+        "role": "Fat Family",
+        "image": "/photos/nelson.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
+      },
+      {
+        "id": "membro-yuri",
+        "name": "Yuri",
+        "role": "Fat Family",
+        "image": "/photos/yuri.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
+      }
+    ]
+  },
+  {
+    "id": "maior-revelacao",
+    "title": "Maior Revelação ✨",
+    "subtitle": "O maior salto do ano: quem surpreendeu todo mundo e entregou uma evolução gigante.",
+    "tag": "REVELAÇÃO",
+    "nominees": [
+      {
+        "id": "rev-2",
+        "name": "Candidato 2",
+        "role": "Aguardando indicações",
+        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "rev-4",
+        "name": "Candidato 4",
+        "role": "Aguardando indicações",
+        "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "rev-3",
+        "name": "Candidato 3",
+        "role": "Aguardando indicações",
+        "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "rev-1",
+        "name": "Candidato 1",
+        "role": "Aguardando indicações",
+        "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80"
+      }
+    ]
+  },
+  {
+    "id": "adicionar-tamae",
+    "title": "Devemos adicionar o Tamaê no grupo? 🤔",
+    "subtitle": "A votação mais esperada do ano: a Fat Family deve oficializar a entrada do Tamaê?",
+    "tag": "DECISÃO",
+    "nominees": [
+      {
+        "id": "tamae-sim",
+        "name": "Sim 👍",
+        "role": "Aceitar e dar as boas-vindas ao Tamaê",
+        "image": "/photos/tamae.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=SimTamae&backgroundColor=22FF88"
+      },
+      {
+        "id": "tamae-nao",
+        "name": "Não 👎",
+        "role": "Barrar a entrada do Tamaê",
+        "image": "/photos/tamae.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=NaoTamae&backgroundColor=FF2A85"
+      }
+    ],
+    "image": "/photos/tamae.jpg"
+  },
+  {
+    "id": "dramaqueen",
+    "title": "Dramaqueen 🎭",
+    "subtitle": "O Oscar do drama: quem fez tempestade em copo d'água e entregou uma novela mexicana completa.",
+    "tag": "DRAMA",
+    "nominees": [
+      {
+        "id": "membro-yuri",
+        "name": "Yuri",
+        "role": "Fat Family",
+        "image": "/photos/yuri.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
+      },
+      {
+        "id": "membro-nelson",
+        "name": "Nelson",
+        "role": "Fat Family",
+        "image": "/photos/nelson.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
+      },
+      {
+        "id": "membro-matheus",
+        "name": "Matheus",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
+      },
+      {
+        "id": "membro-cayo",
+        "name": "Cayo",
+        "role": "Fat Family",
+        "image": "/photos/cayo.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
+      },
+      {
+        "id": "membro-cossari",
+        "name": "Cossari",
+        "role": "Fat Family",
+        "image": "/photos/cossari.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
+      },
+      {
+        "id": "membro-leony",
+        "name": "Leony",
+        "role": "Fat Family",
+        "image": "/photos/leony.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
+      },
+      {
+        "id": "membro-hermes",
+        "name": "Hermes",
+        "role": "Fat Family",
+        "image": "/photos/hermes.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
+      },
+      {
+        "id": "membro-victor",
+        "name": "Victor",
+        "role": "Fat Family",
+        "image": "/photos/victor.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
+      },
+      {
+        "id": "membro-custodio",
+        "name": "Custódio",
+        "role": "Fat Family",
+        "image": "/photos/custodio.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
+      },
+      {
+        "id": "membro-ninho",
+        "name": "Ninho",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
+      },
+      {
+        "id": "membro-paulo",
+        "name": "Paulo",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
+      },
+      {
+        "id": "membro-leonardo-veiga",
+        "name": "Leonardo Veiga",
+        "role": "Fat Family",
+        "image": "/photos/veiga.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
+      },
+      {
+        "id": "membro-gabriel",
+        "name": "Gabriel",
+        "role": "Fat Family",
+        "image": "/photos/deco.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
+      }
+    ]
+  },
+  {
+    "id": "cachaceiro-do-ano",
+    "title": "Cachaceiro do Ano 🍻",
+    "subtitle": "Fígado de aço inoxidável: nunca recusa um copo, não perde saideira e fecha todos os bares.",
+    "tag": "BEBIDA",
+    "nominees": [
+      {
+        "id": "membro-nelson",
+        "name": "Nelson",
+        "role": "Fat Family",
+        "image": "/photos/nelson.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
+      },
+      {
+        "id": "membro-ninho",
+        "name": "Ninho",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
+      },
+      {
+        "id": "membro-victor",
+        "name": "Victor",
+        "role": "Fat Family",
+        "image": "/photos/victor.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
+      },
+      {
+        "id": "membro-yuri",
+        "name": "Yuri",
+        "role": "Fat Family",
+        "image": "/photos/yuri.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
+      },
+      {
+        "id": "membro-paulo",
+        "name": "Paulo",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
+      },
+      {
+        "id": "membro-cayo",
+        "name": "Cayo",
+        "role": "Fat Family",
+        "image": "/photos/cayo.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
+      },
+      {
+        "id": "membro-matheus",
+        "name": "Matheus",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
+      },
+      {
+        "id": "membro-gabriel",
+        "name": "Gabriel",
+        "role": "Fat Family",
+        "image": "/photos/deco.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
+      },
+      {
+        "id": "membro-cossari",
+        "name": "Cossari",
+        "role": "Fat Family",
+        "image": "/photos/cossari.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
+      },
+      {
+        "id": "membro-hermes",
+        "name": "Hermes",
+        "role": "Fat Family",
+        "image": "/photos/hermes.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
+      },
+      {
+        "id": "membro-leony",
+        "name": "Leony",
+        "role": "Fat Family",
+        "image": "/photos/leony.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
+      },
+      {
+        "id": "membro-custodio",
+        "name": "Custódio",
+        "role": "Fat Family",
+        "image": "/photos/custodio.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
+      },
+      {
+        "id": "membro-leonardo-veiga",
+        "name": "Leonardo Veiga",
+        "role": "Fat Family",
+        "image": "/photos/veiga.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
+      }
+    ]
+  },
+  {
+    "id": "pai-do-ano",
+    "title": "Pai do Ano 👶",
+    "subtitle": "Maior energia de paizão: cuidou da galera, deu conselho e evitou desastres no rolê.",
+    "tag": "PAIZÃO",
+    "nominees": [
+      {
+        "id": "membro-cayo",
+        "name": "Cayo",
+        "role": "Fat Family",
+        "image": "/photos/cayo.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
+      },
+      {
+        "id": "membro-leonardo-veiga",
+        "name": "Leonardo Veiga",
+        "role": "Fat Family",
+        "image": "/photos/veiga.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
+      },
+      {
+        "id": "membro-gabriel",
+        "name": "Gabriel",
+        "role": "Fat Family",
+        "image": "/photos/deco.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
+      },
+      {
+        "id": "membro-yuri",
+        "name": "Yuri",
+        "role": "Fat Family",
+        "image": "/photos/yuri.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
+      },
+      {
+        "id": "membro-paulo",
+        "name": "Paulo",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
+      },
+      {
+        "id": "membro-custodio",
+        "name": "Custódio",
+        "role": "Fat Family",
+        "image": "/photos/custodio.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
+      },
+      {
+        "id": "membro-nelson",
+        "name": "Nelson",
+        "role": "Fat Family",
+        "image": "/photos/nelson.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
+      },
+      {
+        "id": "membro-matheus",
+        "name": "Matheus",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
+      },
+      {
+        "id": "membro-victor",
+        "name": "Victor",
+        "role": "Fat Family",
+        "image": "/photos/victor.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
+      },
+      {
+        "id": "membro-ninho",
+        "name": "Ninho",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
+      },
+      {
+        "id": "membro-cossari",
+        "name": "Cossari",
+        "role": "Fat Family",
+        "image": "/photos/cossari.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
+      },
+      {
+        "id": "membro-hermes",
+        "name": "Hermes",
+        "role": "Fat Family",
+        "image": "/photos/hermes.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
+      },
+      {
+        "id": "membro-leony",
+        "name": "Leony",
+        "role": "Fat Family",
+        "image": "/photos/leony.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
+      }
+    ]
+  },
+  {
+    "id": "melhor-role",
+    "title": "Melhor Rolê 🎉",
+    "subtitle": "Aquele que entrou para a história: a festa, resenha ou viagem mais épica e inesquecível.",
+    "tag": "ROLÊ",
+    "nominees": [
       {
         "id": "role-2",
         "name": "Rolê 2",
@@ -28,120 +604,27 @@
         "name": "Rolê 4",
         "role": "Aguardando opções de rolê",
         "image": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=400&auto=format&fit=crop&q=80"
+      },
+      {
+        "id": "role-1",
+        "name": "Rolê 1",
+        "role": "Aguardando opções de rolê",
+        "image": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=400&auto=format&fit=crop&q=80"
       }
     ]
   },
   {
-    "id": "maior-vexame",
-    "title": "Maior Vexame 🤡",
-    "subtitle": "A vergonha alheia ou história mais inacreditável do ano.",
-    "tag": "VEXAME",
+    "id": "amigo-do-ano",
+    "title": "Amigo do Ano 🤝",
+    "subtitle": "Fechamento puro: o parceiro leal que está pronto para qualquer parada, a qualquer hora.",
+    "tag": "LEALDADE",
     "nominees": [
       {
-        "id": "vexame-1",
-        "name": "Vexame 1",
-        "role": "Aguardando relatos",
-        "image": "https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=400&auto=format&fit=crop&q=80"
-      },
-      {
-        "id": "vexame-2",
-        "name": "Vexame 2",
-        "role": "Aguardando relatos",
-        "image": "https://images.unsplash.com/photo-1584441405886-bc91be61e56a?w=400&auto=format&fit=crop&q=80"
-      },
-      {
-        "id": "vexame-3",
-        "name": "Vexame 3",
-        "role": "Aguardando relatos",
-        "image": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=400&auto=format&fit=crop&q=80"
-      },
-      {
-        "id": "vexame-4",
-        "name": "Vexame 4",
-        "role": "Aguardando relatos",
-        "image": "https://images.unsplash.com/photo-1527224857830-43a7acc85260?w=400&auto=format&fit=crop&q=80"
-      }
-    ]
-  },
-  {
-    "id": "maior-revelacao",
-    "title": "Maior Revelação ✨",
-    "subtitle": "Quem chegou surpreendendo e deu um salto de evolução.",
-    "tag": "REVELAÇÃO",
-    "nominees": [
-      {
-        "id": "rev-1",
-        "name": "Candidato 1",
-        "role": "Aguardando indicações",
-        "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&auto=format&fit=crop&q=80"
-      },
-      {
-        "id": "rev-2",
-        "name": "Candidato 2",
-        "role": "Aguardando indicações",
-        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=80"
-      },
-      {
-        "id": "rev-3",
-        "name": "Candidato 3",
-        "role": "Aguardando indicações",
-        "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400&auto=format&fit=crop&q=80"
-      },
-      {
-        "id": "rev-4",
-        "name": "Candidato 4",
-        "role": "Aguardando indicações",
-        "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&auto=format&fit=crop&q=80"
-      }
-    ]
-  },
-  {
-    "id": "pai-do-ano",
-    "title": "Pai do Ano 👶",
-    "subtitle": "Quem teve a maior energia paternal e cuidou de todo mundo.",
-    "tag": "FAMÍLIA",
-    "nominees": [
-      {
-        "id": "membro-cayo",
-        "name": "Cayo",
+        "id": "membro-hermes",
+        "name": "Hermes",
         "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
-      },
-      {
-        "id": "membro-custodio",
-        "name": "Custódio",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
-      },
-      {
-        "id": "membro-gabriel",
-        "name": "Gabriel",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
-      },
-      {
-        "id": "membro-cossari",
-        "name": "Cossari",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
-      },
-      {
-        "id": "membro-leonardo-veiga",
-        "name": "Leonardo Veiga",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
-      },
-      {
-        "id": "membro-leony",
-        "name": "Leony",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
+        "image": "/photos/hermes.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
       },
       {
         "id": "membro-matheus",
@@ -151,10 +634,59 @@
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
+        "id": "membro-gabriel",
+        "name": "Gabriel",
+        "role": "Fat Family",
+        "image": "/photos/deco.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
+      },
+      {
+        "id": "membro-leonardo-veiga",
+        "name": "Leonardo Veiga",
+        "role": "Fat Family",
+        "image": "/photos/veiga.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
+      },
+      {
+        "id": "membro-leony",
+        "name": "Leony",
+        "role": "Fat Family",
+        "image": "/photos/leony.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
+      },
+      {
+        "id": "membro-custodio",
+        "name": "Custódio",
+        "role": "Fat Family",
+        "image": "/photos/custodio.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
+      },
+      {
+        "id": "membro-cossari",
+        "name": "Cossari",
+        "role": "Fat Family",
+        "image": "/photos/cossari.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
+      },
+      {
+        "id": "membro-yuri",
+        "name": "Yuri",
+        "role": "Fat Family",
+        "image": "/photos/yuri.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
+      },
+      {
+        "id": "membro-paulo",
+        "name": "Paulo",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
+      },
+      {
         "id": "membro-nelson",
         "name": "Nelson",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/nelson.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
       },
       {
@@ -165,32 +697,18 @@
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
-        "id": "membro-paulo",
-        "name": "Paulo",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
-      },
-      {
         "id": "membro-victor",
         "name": "Victor",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/victor.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
       },
       {
-        "id": "membro-yuri",
-        "name": "Yuri",
+        "id": "membro-cayo",
+        "name": "Cayo",
         "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
-      },
-      {
-        "id": "membro-hermes",
-        "name": "Hermes",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
+        "image": "/photos/cayo.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
       }
     ]
   },
@@ -201,60 +719,60 @@
     "tag": "TRETA",
     "nominees": [
       {
-        "id": "membro-cayo",
-        "name": "Cayo",
+        "id": "membro-hermes",
+        "name": "Hermes",
         "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
-      },
-      {
-        "id": "membro-custodio",
-        "name": "Custódio",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
-      },
-      {
-        "id": "membro-gabriel",
-        "name": "Gabriel",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
+        "image": "/photos/hermes.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
       },
       {
         "id": "membro-cossari",
         "name": "Cossari",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/cossari.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
+      },
+      {
+        "id": "membro-custodio",
+        "name": "Custódio",
+        "role": "Fat Family",
+        "image": "/photos/custodio.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
+      },
+      {
+        "id": "membro-yuri",
+        "name": "Yuri",
+        "role": "Fat Family",
+        "image": "/photos/yuri.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
       },
       {
         "id": "membro-leonardo-veiga",
         "name": "Leonardo Veiga",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/veiga.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
       },
       {
-        "id": "membro-leony",
-        "name": "Leony",
+        "id": "membro-victor",
+        "name": "Victor",
         "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
+        "image": "/photos/victor.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
       },
       {
-        "id": "membro-matheus",
-        "name": "Matheus",
+        "id": "membro-gabriel",
+        "name": "Gabriel",
         "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
+        "image": "/photos/deco.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
       },
       {
-        "id": "membro-nelson",
-        "name": "Nelson",
+        "id": "membro-cayo",
+        "name": "Cayo",
         "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
+        "image": "/photos/cayo.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
       },
       {
         "id": "membro-ninho",
@@ -264,82 +782,18 @@
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
+        "id": "membro-nelson",
+        "name": "Nelson",
+        "role": "Fat Family",
+        "image": "/photos/nelson.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
+      },
+      {
         "id": "membro-paulo",
         "name": "Paulo",
         "role": "Fat Family",
         "image": "",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
-      },
-      {
-        "id": "membro-victor",
-        "name": "Victor",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
-      },
-      {
-        "id": "membro-yuri",
-        "name": "Yuri",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
-      },
-      {
-        "id": "membro-hermes",
-        "name": "Hermes",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
-      }
-    ]
-  },
-  {
-    "id": "dramaqueen",
-    "title": "Dramaqueen 🎭",
-    "subtitle": "Quem fez tempestade em copo d'água e entregou o maior drama.",
-    "tag": "DRAMA",
-    "nominees": [
-      {
-        "id": "membro-cayo",
-        "name": "Cayo",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
-      },
-      {
-        "id": "membro-custodio",
-        "name": "Custódio",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
-      },
-      {
-        "id": "membro-gabriel",
-        "name": "Gabriel",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
-      },
-      {
-        "id": "membro-cossari",
-        "name": "Cossari",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
-      },
-      {
-        "id": "membro-leonardo-veiga",
-        "name": "Leonardo Veiga",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
-      },
-      {
-        "id": "membro-leony",
-        "name": "Leony",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
       },
       {
         "id": "membro-matheus",
@@ -349,135 +803,25 @@
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
-        "id": "membro-nelson",
-        "name": "Nelson",
+        "id": "membro-leony",
+        "name": "Leony",
         "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
-      },
-      {
-        "id": "membro-ninho",
-        "name": "Ninho",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
-      },
-      {
-        "id": "membro-paulo",
-        "name": "Paulo",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
-      },
-      {
-        "id": "membro-victor",
-        "name": "Victor",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
-      },
-      {
-        "id": "membro-yuri",
-        "name": "Yuri",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
-      },
-      {
-        "id": "membro-hermes",
-        "name": "Hermes",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
-      }
-    ]
-  },
-  {
-    "id": "adicao-novo-membro",
-    "title": "Adição de Novo Membro 🆕",
-    "subtitle": "Quem merece ser oficialmente batizado e integrado na Fat Family.",
-    "tag": "RECRUTAMENTO",
-    "nominees": [
-      {
-        "id": "novo-1",
-        "name": "Novo Membro 1",
-        "role": "Candidato a Membro",
-        "image": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&auto=format&fit=crop&q=80"
-      },
-      {
-        "id": "novo-2",
-        "name": "Novo Membro 2",
-        "role": "Candidato a Membro",
-        "image": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&auto=format&fit=crop&q=80"
-      },
-      {
-        "id": "novo-3",
-        "name": "Novo Membro 3",
-        "role": "Candidato a Membro",
-        "image": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&auto=format&fit=crop&q=80"
+        "image": "/photos/leony.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
       }
     ]
   },
   {
     "id": "premio-chico-moedas",
     "title": "Prêmio \"Chico Moedas\" 💔",
-    "subtitle": "Aquele que vacilou no amor ou na lealdade com muito estilo.",
-    "tag": "VACILO",
+    "subtitle": "O golpe tá aí: aquele que vacilou no amor ou na lealdade, mas manteve o charme inabalável.",
+    "tag": "💔 VACILÃO CHARMOSO",
     "nominees": [
-      {
-        "id": "membro-cayo",
-        "name": "Cayo",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
-      },
-      {
-        "id": "membro-custodio",
-        "name": "Custódio",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
-      },
-      {
-        "id": "membro-gabriel",
-        "name": "Gabriel",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
-      },
-      {
-        "id": "membro-cossari",
-        "name": "Cossari",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
-      },
-      {
-        "id": "membro-leonardo-veiga",
-        "name": "Leonardo Veiga",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
-      },
-      {
-        "id": "membro-leony",
-        "name": "Leony",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
-      },
-      {
-        "id": "membro-matheus",
-        "name": "Matheus",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
-      },
       {
         "id": "membro-nelson",
         "name": "Nelson",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/nelson.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
       },
       {
@@ -486,6 +830,55 @@
         "role": "Fat Family",
         "image": "",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
+      },
+      {
+        "id": "membro-gabriel",
+        "name": "Gabriel",
+        "role": "Fat Family",
+        "image": "/photos/deco.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
+      },
+      {
+        "id": "membro-custodio",
+        "name": "Custódio",
+        "role": "Fat Family",
+        "image": "/photos/custodio.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
+      },
+      {
+        "id": "membro-cossari",
+        "name": "Cossari",
+        "role": "Fat Family",
+        "image": "/photos/cossari.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
+      },
+      {
+        "id": "membro-leonardo-veiga",
+        "name": "Leonardo Veiga",
+        "role": "Fat Family",
+        "image": "/photos/veiga.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
+      },
+      {
+        "id": "membro-yuri",
+        "name": "Yuri",
+        "role": "Fat Family",
+        "image": "/photos/yuri.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
+      },
+      {
+        "id": "membro-hermes",
+        "name": "Hermes",
+        "role": "Fat Family",
+        "image": "/photos/hermes.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
+      },
+      {
+        "id": "membro-cayo",
+        "name": "Cayo",
+        "role": "Fat Family",
+        "image": "/photos/cayo.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
       },
       {
         "id": "membro-paulo",
@@ -498,72 +891,8 @@
         "id": "membro-victor",
         "name": "Victor",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/victor.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
-      },
-      {
-        "id": "membro-yuri",
-        "name": "Yuri",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
-      },
-      {
-        "id": "membro-hermes",
-        "name": "Hermes",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
-      }
-    ]
-  },
-  {
-    "id": "lenda-urbana",
-    "title": "Lenda Urbana 👻",
-    "subtitle": "Aquele que todo mundo jura que existe, mas ninguém vê nos rolês.",
-    "tag": "SUMIDO",
-    "nominees": [
-      {
-        "id": "membro-cayo",
-        "name": "Cayo",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
-      },
-      {
-        "id": "membro-custodio",
-        "name": "Custódio",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
-      },
-      {
-        "id": "membro-gabriel",
-        "name": "Gabriel",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
-      },
-      {
-        "id": "membro-cossari",
-        "name": "Cossari",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
-      },
-      {
-        "id": "membro-leonardo-veiga",
-        "name": "Leonardo Veiga",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
-      },
-      {
-        "id": "membro-leony",
-        "name": "Leony",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
       },
       {
         "id": "membro-matheus",
@@ -573,195 +902,40 @@
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
-        "id": "membro-nelson",
-        "name": "Nelson",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
-      },
-      {
-        "id": "membro-ninho",
-        "name": "Ninho",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
-      },
-      {
-        "id": "membro-paulo",
-        "name": "Paulo",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
-      },
-      {
-        "id": "membro-victor",
-        "name": "Victor",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
-      },
-      {
-        "id": "membro-yuri",
-        "name": "Yuri",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
-      },
-      {
-        "id": "membro-hermes",
-        "name": "Hermes",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
-      }
-    ]
-  },
-  {
-    "id": "mao-de-vaca",
-    "title": "Mão de Vaca 💸",
-    "subtitle": "Aquele que calcula o centavo do Pix e some na hora da conta.",
-    "tag": "ECONOMIA",
-    "nominees": [
-      {
-        "id": "membro-cayo",
-        "name": "Cayo",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
-      },
-      {
-        "id": "membro-custodio",
-        "name": "Custódio",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
-      },
-      {
-        "id": "membro-gabriel",
-        "name": "Gabriel",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
-      },
-      {
-        "id": "membro-cossari",
-        "name": "Cossari",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
-      },
-      {
-        "id": "membro-leonardo-veiga",
-        "name": "Leonardo Veiga",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
-      },
-      {
         "id": "membro-leony",
         "name": "Leony",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/leony.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
-      },
-      {
-        "id": "membro-matheus",
-        "name": "Matheus",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
-      },
-      {
-        "id": "membro-nelson",
-        "name": "Nelson",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
-      },
-      {
-        "id": "membro-ninho",
-        "name": "Ninho",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
-      },
-      {
-        "id": "membro-paulo",
-        "name": "Paulo",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
-      },
-      {
-        "id": "membro-victor",
-        "name": "Victor",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
-      },
-      {
-        "id": "membro-yuri",
-        "name": "Yuri",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
-      },
-      {
-        "id": "membro-hermes",
-        "name": "Hermes",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
       }
     ]
   },
   {
     "id": "fofoqueiro-do-ano",
     "title": "Fofoqueiro do Ano 📢",
-    "subtitle": "A central de notícias oficial: sabe de tudo antes de acontecer.",
-    "tag": "NOTÍCIAS",
+    "subtitle": "Central de notícias 24h: quem sabe de todos os prints e babados antes dos envolvidos.",
+    "tag": "FOFOCA",
     "nominees": [
       {
-        "id": "membro-cayo",
-        "name": "Cayo",
+        "id": "membro-hermes",
+        "name": "Hermes",
         "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
+        "image": "/photos/hermes.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
       },
       {
-        "id": "membro-custodio",
-        "name": "Custódio",
+        "id": "membro-nelson",
+        "name": "Nelson",
         "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
-      },
-      {
-        "id": "membro-gabriel",
-        "name": "Gabriel",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
+        "image": "/photos/nelson.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
       },
       {
         "id": "membro-cossari",
         "name": "Cossari",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/cossari.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
-      },
-      {
-        "id": "membro-leonardo-veiga",
-        "name": "Leonardo Veiga",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
-      },
-      {
-        "id": "membro-leony",
-        "name": "Leony",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
       },
       {
         "id": "membro-matheus",
@@ -771,11 +945,11 @@
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
-        "id": "membro-nelson",
-        "name": "Nelson",
+        "id": "membro-yuri",
+        "name": "Yuri",
         "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
+        "image": "/photos/yuri.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
       },
       {
         "id": "membro-ninho",
@@ -785,202 +959,46 @@
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
-        "id": "membro-paulo",
-        "name": "Paulo",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
-      },
-      {
-        "id": "membro-victor",
-        "name": "Victor",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
-      },
-      {
-        "id": "membro-yuri",
-        "name": "Yuri",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
-      },
-      {
-        "id": "membro-hermes",
-        "name": "Hermes",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
-      }
-    ]
-  },
-  {
-    "id": "escravo-clt",
-    "title": "Escravo CLT 💼",
-    "subtitle": "Quem vive pelo trabalho, hora extra e bate ponto até dormindo.",
-    "tag": "TRABALHO",
-    "nominees": [
-      {
-        "id": "membro-cayo",
-        "name": "Cayo",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
-      },
-      {
         "id": "membro-custodio",
         "name": "Custódio",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/custodio.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
       },
       {
         "id": "membro-gabriel",
         "name": "Gabriel",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/deco.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
       },
-      {
-        "id": "membro-cossari",
-        "name": "Cossari",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
-      },
-      {
-        "id": "membro-leonardo-veiga",
-        "name": "Leonardo Veiga",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
-      },
-      {
-        "id": "membro-leony",
-        "name": "Leony",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
-      },
-      {
-        "id": "membro-matheus",
-        "name": "Matheus",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
-      },
-      {
-        "id": "membro-nelson",
-        "name": "Nelson",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
-      },
-      {
-        "id": "membro-ninho",
-        "name": "Ninho",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
-      },
-      {
-        "id": "membro-paulo",
-        "name": "Paulo",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
-      },
-      {
-        "id": "membro-victor",
-        "name": "Victor",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
-      },
-      {
-        "id": "membro-yuri",
-        "name": "Yuri",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
-      },
-      {
-        "id": "membro-hermes",
-        "name": "Hermes",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
-      }
-    ]
-  },
-  {
-    "id": "previsao-pai-do-ano-2027",
-    "title": "Previsão Pai do Ano de 2027 🔮",
-    "subtitle": "Quem é a próxima vítima que vai encomendar um herdeiro até 2027.",
-    "tag": "PREVISÃO",
-    "nominees": [
       {
         "id": "membro-cayo",
         "name": "Cayo",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/cayo.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
-      },
-      {
-        "id": "membro-custodio",
-        "name": "Custódio",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
-      },
-      {
-        "id": "membro-gabriel",
-        "name": "Gabriel",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
-      },
-      {
-        "id": "membro-cossari",
-        "name": "Cossari",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
-      },
-      {
-        "id": "membro-leonardo-veiga",
-        "name": "Leonardo Veiga",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
       },
       {
         "id": "membro-leony",
         "name": "Leony",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/leony.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
       },
       {
-        "id": "membro-matheus",
-        "name": "Matheus",
+        "id": "membro-leonardo-veiga",
+        "name": "Leonardo Veiga",
         "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
+        "image": "/photos/veiga.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
       },
       {
-        "id": "membro-nelson",
-        "name": "Nelson",
+        "id": "membro-victor",
+        "name": "Victor",
         "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
-      },
-      {
-        "id": "membro-ninho",
-        "name": "Ninho",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
+        "image": "/photos/victor.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
       },
       {
         "id": "membro-paulo",
@@ -988,77 +1006,91 @@
         "role": "Fat Family",
         "image": "",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
-      },
-      {
-        "id": "membro-victor",
-        "name": "Victor",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
-      },
-      {
-        "id": "membro-yuri",
-        "name": "Yuri",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
-      },
-      {
-        "id": "membro-hermes",
-        "name": "Hermes",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
       }
     ]
   },
   {
     "id": "quem-sera-gay-em-2027",
     "title": "Quem Será Gay em 2027 🌈",
-    "subtitle": "A profecia astrológica e previsão do grupo para 2027.",
-    "tag": "FUTURO",
+    "subtitle": "A previsão astrológica: quem vai chutar o balde e se libertar com estilo até 2027.",
+    "tag": "PREVISÃO",
     "nominees": [
       {
-        "id": "membro-cayo",
-        "name": "Cayo",
+        "id": "membro-victor",
+        "name": "Victor",
         "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
-      },
-      {
-        "id": "membro-custodio",
-        "name": "Custódio",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
-      },
-      {
-        "id": "membro-gabriel",
-        "name": "Gabriel",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
-      },
-      {
-        "id": "membro-cossari",
-        "name": "Cossari",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
-      },
-      {
-        "id": "membro-leonardo-veiga",
-        "name": "Leonardo Veiga",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
+        "image": "/photos/victor.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
       },
       {
         "id": "membro-leony",
         "name": "Leony",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/leony.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
+      },
+      {
+        "id": "membro-hermes",
+        "name": "Hermes",
+        "role": "Fat Family",
+        "image": "/photos/hermes.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
+      },
+      {
+        "id": "membro-ninho",
+        "name": "Ninho",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
+      },
+      {
+        "id": "membro-leonardo-veiga",
+        "name": "Leonardo Veiga",
+        "role": "Fat Family",
+        "image": "/photos/veiga.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
+      },
+      {
+        "id": "membro-cossari",
+        "name": "Cossari",
+        "role": "Fat Family",
+        "image": "/photos/cossari.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
+      },
+      {
+        "id": "membro-cayo",
+        "name": "Cayo",
+        "role": "Fat Family",
+        "image": "/photos/cayo.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
+      },
+      {
+        "id": "membro-gabriel",
+        "name": "Gabriel",
+        "role": "Fat Family",
+        "image": "/photos/deco.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
+      },
+      {
+        "id": "membro-custodio",
+        "name": "Custódio",
+        "role": "Fat Family",
+        "image": "/photos/custodio.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
+      },
+      {
+        "id": "membro-paulo",
+        "name": "Paulo",
+        "role": "Fat Family",
+        "image": "",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
+      },
+      {
+        "id": "membro-yuri",
+        "name": "Yuri",
+        "role": "Fat Family",
+        "image": "/photos/yuri.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
       },
       {
         "id": "membro-matheus",
@@ -1071,8 +1103,23 @@
         "id": "membro-nelson",
         "name": "Nelson",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/nelson.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
+      }
+    ]
+  },
+  {
+    "id": "escravo-clt",
+    "title": "Escravo CLT 💼",
+    "subtitle": "Herói corporativo: vive pelo trabalho, acumula hora extra e responde firma até dormindo.",
+    "tag": "CLT",
+    "nominees": [
+      {
+        "id": "membro-gabriel",
+        "name": "Gabriel",
+        "role": "Fat Family",
+        "image": "/photos/deco.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
       },
       {
         "id": "membro-ninho",
@@ -1082,82 +1129,53 @@
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
       },
       {
-        "id": "membro-paulo",
-        "name": "Paulo",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
-      },
-      {
         "id": "membro-victor",
         "name": "Victor",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/victor.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
+      },
+      {
+        "id": "membro-nelson",
+        "name": "Nelson",
+        "role": "Fat Family",
+        "image": "/photos/nelson.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
+      },
+      {
+        "id": "membro-leonardo-veiga",
+        "name": "Leonardo Veiga",
+        "role": "Fat Family",
+        "image": "/photos/veiga.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
       },
       {
         "id": "membro-yuri",
         "name": "Yuri",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/yuri.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
       },
       {
         "id": "membro-hermes",
         "name": "Hermes",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/hermes.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
-      }
-    ]
-  },
-  {
-    "id": "amigo-do-ano",
-    "title": "Amigo do Ano 🤝",
-    "subtitle": "Aquele que fecha com você em qualquer situação, sem pestanejar.",
-    "tag": "PARCERIA",
-    "nominees": [
-      {
-        "id": "membro-cayo",
-        "name": "Cayo",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
-      },
-      {
-        "id": "membro-custodio",
-        "name": "Custódio",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
-      },
-      {
-        "id": "membro-gabriel",
-        "name": "Gabriel",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
-      },
-      {
-        "id": "membro-cossari",
-        "name": "Cossari",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
-      },
-      {
-        "id": "membro-leonardo-veiga",
-        "name": "Leonardo Veiga",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
       },
       {
         "id": "membro-leony",
         "name": "Leony",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/leony.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
+      },
+      {
+        "id": "membro-cossari",
+        "name": "Cossari",
+        "role": "Fat Family",
+        "image": "/photos/cossari.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
       },
       {
         "id": "membro-matheus",
@@ -1167,20 +1185,6 @@
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
-        "id": "membro-nelson",
-        "name": "Nelson",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
-      },
-      {
-        "id": "membro-ninho",
-        "name": "Ninho",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
-      },
-      {
         "id": "membro-paulo",
         "name": "Paulo",
         "role": "Fat Family",
@@ -1188,75 +1192,68 @@
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
       },
       {
-        "id": "membro-victor",
-        "name": "Victor",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
-      },
-      {
-        "id": "membro-yuri",
-        "name": "Yuri",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
-      },
-      {
-        "id": "membro-hermes",
-        "name": "Hermes",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
-      }
-    ]
-  },
-  {
-    "id": "cachaceiro-do-ano",
-    "title": "Cachaceiro do Ano 🍻",
-    "subtitle": "O fígado de aço que nunca recusa um copo e fecha os bares.",
-    "tag": "RESENHA",
-    "nominees": [
-      {
         "id": "membro-cayo",
         "name": "Cayo",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/cayo.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
       },
       {
         "id": "membro-custodio",
         "name": "Custódio",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/custodio.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
-      },
+      }
+    ]
+  },
+  {
+    "id": "mao-de-vaca",
+    "title": "Mão de Vaca 💸",
+    "subtitle": "O terror do Pix: calcula até o guardanapo e vai ao banheiro na hora que a conta chega.",
+    "tag": "MÃO DE VACA",
+    "nominees": [
       {
-        "id": "membro-gabriel",
-        "name": "Gabriel",
+        "id": "membro-custodio",
+        "name": "Custódio",
         "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
-      },
-      {
-        "id": "membro-cossari",
-        "name": "Cossari",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
-      },
-      {
-        "id": "membro-leonardo-veiga",
-        "name": "Leonardo Veiga",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
+        "image": "/photos/custodio.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Custódio&backgroundColor=00F0FF"
       },
       {
         "id": "membro-leony",
         "name": "Leony",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/leony.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leony&backgroundColor=9933FF"
+      },
+      {
+        "id": "membro-hermes",
+        "name": "Hermes",
+        "role": "Fat Family",
+        "image": "/photos/hermes.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
+      },
+      {
+        "id": "membro-cossari",
+        "name": "Cossari",
+        "role": "Fat Family",
+        "image": "/photos/cossari.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cossari&backgroundColor=22FF88"
+      },
+      {
+        "id": "membro-yuri",
+        "name": "Yuri",
+        "role": "Fat Family",
+        "image": "/photos/yuri.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
+      },
+      {
+        "id": "membro-cayo",
+        "name": "Cayo",
+        "role": "Fat Family",
+        "image": "/photos/cayo.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Cayo&backgroundColor=E6FF00"
       },
       {
         "id": "membro-matheus",
@@ -1266,18 +1263,18 @@
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Matheus&backgroundColor=00E5FF"
       },
       {
-        "id": "membro-nelson",
-        "name": "Nelson",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
-      },
-      {
         "id": "membro-ninho",
         "name": "Ninho",
         "role": "Fat Family",
         "image": "",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ninho&backgroundColor=FF6B6B"
+      },
+      {
+        "id": "membro-leonardo-veiga",
+        "name": "Leonardo Veiga",
+        "role": "Fat Family",
+        "image": "/photos/veiga.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Leonardo Veiga&backgroundColor=FF8800"
       },
       {
         "id": "membro-paulo",
@@ -1287,47 +1284,25 @@
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Paulo&backgroundColor=4ECDC4"
       },
       {
+        "id": "membro-gabriel",
+        "name": "Gabriel",
+        "role": "Fat Family",
+        "image": "/photos/deco.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Gabriel&backgroundColor=FF2A85"
+      },
+      {
+        "id": "membro-nelson",
+        "name": "Nelson",
+        "role": "Fat Family",
+        "image": "/photos/nelson.jpg",
+        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nelson&backgroundColor=FFD700"
+      },
+      {
         "id": "membro-victor",
         "name": "Victor",
         "role": "Fat Family",
-        "image": "",
+        "image": "/photos/victor.jpg",
         "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Victor&backgroundColor=A8FF3E"
-      },
-      {
-        "id": "membro-yuri",
-        "name": "Yuri",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Yuri&backgroundColor=FF1493"
-      },
-      {
-        "id": "membro-hermes",
-        "name": "Hermes",
-        "role": "Fat Family",
-        "image": "",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Hermes&backgroundColor=7B68EE"
-      }
-    ]
-  },
-  {
-    "id": "adicionar-tamae",
-    "title": "Devemos adicionar o Tamaê no grupo? 🤔",
-    "subtitle": "Votação oficial de aceitação: Sim ou Não.",
-    "tag": "DECISÃO FAT FAMILY",
-    "nominees": [
-      {
-        "id": "tamae-sim",
-        "name": "Sim 👍",
-        "role": "Aceitar e dar as boas-vindas ao Tamaê",
-        "image": "https://images.unsplash.com/photo-1543807535-eceef0bc6599?w=400&auto=format&fit=crop&q=80",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=SimTamae&backgroundColor=22FF88"
-      },
-      {
-        "id": "tamae-nao",
-        "name": "Não 👎",
-        "role": "Barrar a entrada do Tamaê",
-        "image": "https://images.unsplash.com/photo-1584824486509-112e4181ff6b?w=400&auto=format&fit=crop&q=80",
-        "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=NaoTamae&backgroundColor=FF2A85"
       }
     ]
   }

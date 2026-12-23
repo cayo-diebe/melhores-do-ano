@@ -144,20 +144,49 @@ export const CategoryRevealShow: React.FC<CategoryRevealShowProps> = ({
 
   return (
     <div className="w-full max-w-5xl mx-auto px-3 py-4 pb-24">
-      {/* Compact Header */}
-      <div className="bg-[#FFFDF9] border-2 border-black p-3 md:p-4 shadow-brutal mb-4 text-center">
-        <div className="flex items-center justify-center gap-2 mb-1">
-          <span className="bg-[#FF2A85] text-white font-mono font-bold text-[10px] px-2 py-0.5 uppercase">
+      {/* High-Impact Reveal Header */}
+      <div className="bg-[#FFFDF9] border-3 border-black p-4 md:p-5 shadow-brutal mb-5 text-center">
+        <div className="flex items-center justify-center gap-2 mb-2 flex-wrap">
+          <span className="bg-[#FF2A85] text-white font-mono font-black text-xs px-2.5 py-1 uppercase shadow-brutal-sm tracking-wide">
             APURAÇÃO OFICIAL
           </span>
-          <span className="font-mono text-xs font-bold text-neutral-500 uppercase">
-            CATEGORIA {categoryIndex + 1} DE {totalCategories}
+          <span className="bg-[#E6FF00] text-black border-2 border-black font-mono text-xs md:text-sm font-black px-3 py-0.5 uppercase shadow-brutal-sm tracking-wider">
+            CATEGORIA {categoryIndex + 1}/{totalCategories}
           </span>
+          {category.tag && (
+            <span className="bg-[#141414] text-white font-mono font-black text-xs px-3 py-1 uppercase shadow-brutal-sm tracking-wider border-2 border-black">
+              {category.tag}
+            </span>
+          )}
         </div>
 
-        <h1 className="font-display font-black text-xl md:text-3xl text-[#141414] leading-tight">
+        <h1 className="font-display font-black text-2xl sm:text-3xl md:text-4xl text-[#141414] leading-snug mb-2 tracking-normal">
           {category.title}
         </h1>
+
+        {category.subtitle && (
+          <div className="inline-flex items-center gap-2 bg-[#FAF7EE] border-2 border-black/80 px-3.5 py-1.5 text-neutral-800 shadow-brutal-sm text-xs sm:text-sm font-sans font-semibold leading-relaxed max-w-2xl mx-auto mt-1">
+            <span className="text-[#FF2A85] font-black text-base select-none">“</span>
+            <span>{category.subtitle}</span>
+            <span className="text-[#FF2A85] font-black text-base select-none">”</span>
+          </div>
+        )}
+
+        {/* Featured Special Category Image (e.g. Tamaê) */}
+        {category.image && (
+          <div className="mt-3 flex items-center justify-center">
+            <div className="relative w-24 h-24 sm:w-28 sm:h-28 bg-white border-2 border-black p-1 shadow-brutal-sm transform rotate-[-1deg]">
+              <img
+                src={category.image}
+                alt="Tamaê"
+                className="w-full h-full object-cover border border-black"
+              />
+              <span className="absolute -top-2 left-1/2 -translate-x-1/2 bg-[#E6FF00] text-black text-[9px] font-mono font-black px-1.5 border border-black uppercase shadow-xs">
+                TAMAÊ
+              </span>
+            </div>
+          </div>
+        )}
       </div>
 
       {/* STAGE 1: SUSPENSE COUNTDOWN OVERLAY */}

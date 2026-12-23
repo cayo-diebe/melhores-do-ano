@@ -15,8 +15,9 @@
   }
 
   h1, h2, h3, .font-display {
-    font-family: 'Syne', Impact, sans-serif;
-    letter-spacing: -0.03em;
+    font-family: 'Space Grotesk', Impact, sans-serif;
+    letter-spacing: -0.01em;
+    line-height: 1.15;
   }
 }
 
